@@ -1,0 +1,710 @@
+{
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "opencv": "4.13.0",
+    "pillow": "12.3.0",
+    "pytesseract": "0.3.13",
+    "tesseract": "5.5.3.20260724",
+    "languages": [
+      "afr",
+      "amh",
+      "ara",
+      "asm",
+      "aze",
+      "aze_cyrl",
+      "bel",
+      "ben",
+      "bod",
+      "bos",
+      "bre",
+      "bul",
+      "cat",
+      "ceb",
+      "ces",
+      "chi_sim",
+      "chi_sim_vert",
+      "chi_tra",
+      "chi_tra_vert",
+      "chr",
+      "cos",
+      "cym",
+      "dan",
+      "deu",
+      "deu_latf",
+      "div",
+      "dzo",
+      "ell",
+      "eng",
+      "enm",
+      "epo",
+      "equ",
+      "est",
+      "eus",
+      "fao",
+      "fas",
+      "fil",
+      "fin",
+      "fra",
+      "frm",
+      "fry",
+      "gla",
+      "gle",
+      "glg",
+      "grc",
+      "guj",
+      "hat",
+      "heb",
+      "hin",
+      "hrv",
+      "hun",
+      "hye",
+      "iku",
+      "ind",
+      "isl",
+      "ita",
+      "ita_old",
+      "jav",
+      "jpn",
+      "jpn_vert",
+      "kan",
+      "kat",
+      "kat_old",
+      "kaz",
+      "khm",
+      "kir",
+      "kmr",
+      "kor",
+      "lao",
+      "lat",
+      "lav",
+      "lit",
+      "ltz",
+      "mal",
+      "mar",
+      "mkd",
+      "mlt",
+      "mon",
+      "mri",
+      "msa",
+      "mya",
+      "nep",
+      "nld",
+      "nor",
+      "oci",
+      "ori",
+      "pan",
+      "pol",
+      "por",
+      "pus",
+      "que",
+      "ron",
+      "rus",
+      "san",
+      "sin",
+      "slk",
+      "slv",
+      "snd",
+      "spa",
+      "spa_old",
+      "sqi",
+      "srp",
+      "srp_latn",
+      "sun",
+      "swa",
+      "swe",
+      "syr",
+      "tam",
+      "tat",
+      "tel",
+      "tgk",
+      "tha",
+      "tir",
+      "ton",
+      "tur",
+      "uig",
+      "ukr",
+      "urd",
+      "uzb",
+      "uzb_cyrl",
+      "vie",
+      "yid",
+      "yor"
+    ],
+    "omp_thread_limit": "1"
+  },
+  "dataset": {
+    "development": false,
+    "images": 8,
+    "source": "validation_results\\documents",
+    "sha256": {
+      "fr_a_clean": "ce1ab4b91fb13cdafe8724f50566384669bb2e09d5c6972736dccb0e1cb0c53d",
+      "fr_a_stress": "a8c33454b4961723ab87c34ed9c689542846dea448f0c7d3e38ac4a6c4cbb14e",
+      "fr_b_clean": "b431bb63c9e8a6399f2fa34a359efda43e793ae9dae0fa61fbf32a5f72cecbfd",
+      "fr_b_stress": "e68090ff058e1afc2f27e16e5fe9bb2fbac22c091869884b31a57567ba5b902c",
+      "ar_a_clean": "44fc3a8a604c474ce4211703fb27f132d769a4de11bcdea9cd6a3e8826aa9c8f",
+      "ar_a_stress": "e719581b51281dd6d667e945e00741a641c064351893670b4b97cd16ff6470f3",
+      "ar_b_clean": "de43acbd1a0f5bc51d9415fb85642ae27a3f9f164c9c57b06bd800071647d86e",
+      "ar_b_stress": "bc7822e51cc1f91e1a03cbefa96f92972df9dffaabc65d1cde84e7022b3fae0d"
+    }
+  },
+  "modes": {
+    "adaptive": {
+      "overall": {
+        "correct_fields": 20,
+        "total_fields": 24,
+        "accuracy_percent": 83.33,
+        "cer_percent": 1.43,
+        "character_errors": 5,
+        "reference_characters": 350,
+        "details": [
+          {
+            "document": "fr_a_clean",
+            "field": "company_name",
+            "expected": "Atlas Fictif",
+            "extracted": "Atlas Fictif",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_a_clean",
+            "field": "tax_id",
+            "expected": "4826190",
+            "extracted": "4826190",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_a_clean",
+            "field": "address",
+            "expected": "24 rue des Jasmins, Tunis",
+            "extracted": "24 rue des Jasmins, Tunis",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_a_stress",
+            "field": "company_name",
+            "expected": "Atlas Fictif",
+            "extracted": "Atlas Fictif",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_a_stress",
+            "field": "tax_id",
+            "expected": "4826190",
+            "extracted": "4826190",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_a_stress",
+            "field": "address",
+            "expected": "24 rue des Jasmins, Tunis",
+            "extracted": "24 rue des Jasmins, Tunis",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_clean",
+            "field": "company_name",
+            "expected": "Orion Mobilite",
+            "extracted": "Orion Mobilite",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_clean",
+            "field": "tax_id",
+            "expected": "0918374",
+            "extracted": "0918374",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_clean",
+            "field": "address",
+            "expected": "8 avenue des Pins, Ariana",
+            "extracted": "8 avenue des Pins, Ariana",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_stress",
+            "field": "company_name",
+            "expected": "Orion Mobilite",
+            "extracted": "Orion Mobilite",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_stress",
+            "field": "tax_id",
+            "expected": "0918374",
+            "extracted": "0918374",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_stress",
+            "field": "address",
+            "expected": "8 avenue des Pins, Ariana",
+            "extracted": "8 avenue des Pins, Ariana",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_a_clean",
+            "field": "company_name",
+            "expected": "شركة النور للنقل",
+            "extracted": "شركة النور للنقل",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_a_clean",
+            "field": "tax_id",
+            "expected": "3849207",
+            "extracted": "3849207",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_a_clean",
+            "field": "address",
+            "expected": "شارع الورد، أريانة",
+            "extracted": "شارع الورد» أريانة.",
+            "correct": false,
+            "character_errors": 2
+          },
+          {
+            "document": "ar_a_stress",
+            "field": "company_name",
+            "expected": "شركة النور للنقل",
+            "extracted": "شركة النور للنقل",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_a_stress",
+            "field": "tax_id",
+            "expected": "3849207",
+            "extracted": "3849207",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_a_stress",
+            "field": "address",
+            "expected": "شارع الورد، أريانة",
+            "extracted": "شارع الوردء أريانة",
+            "correct": false,
+            "character_errors": 1
+          },
+          {
+            "document": "ar_b_clean",
+            "field": "company_name",
+            "expected": "مؤسسة النجمة للخدمات",
+            "extracted": "مؤسسة النجمة للخدمات",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_b_clean",
+            "field": "tax_id",
+            "expected": "0527618",
+            "extracted": "0527618",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_b_clean",
+            "field": "address",
+            "expected": "نهج الزيتون، تونس",
+            "extracted": "نهج الزيتون» تونس",
+            "correct": false,
+            "character_errors": 1
+          },
+          {
+            "document": "ar_b_stress",
+            "field": "company_name",
+            "expected": "مؤسسة النجمة للخدمات",
+            "extracted": "مؤسسة النجمة للخدمات",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_b_stress",
+            "field": "tax_id",
+            "expected": "0527618",
+            "extracted": "0527618",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_b_stress",
+            "field": "address",
+            "expected": "نهج الزيتون، تونس",
+            "extracted": "نهج الزيتون» تونس",
+            "correct": false,
+            "character_errors": 1
+          }
+        ]
+      },
+      "by_language": {
+        "fra": {
+          "correct_fields": 12,
+          "total_fields": 12,
+          "accuracy_percent": 100.0,
+          "cer_percent": 0.0,
+          "character_errors": 0,
+          "reference_characters": 180
+        },
+        "ara": {
+          "correct_fields": 8,
+          "total_fields": 12,
+          "accuracy_percent": 66.67,
+          "cer_percent": 2.94,
+          "character_errors": 5,
+          "reference_characters": 170
+        }
+      },
+      "by_condition": {
+        "clean": {
+          "correct_fields": 10,
+          "total_fields": 12,
+          "accuracy_percent": 83.33,
+          "cer_percent": 1.71,
+          "character_errors": 3,
+          "reference_characters": 175
+        },
+        "stress": {
+          "correct_fields": 10,
+          "total_fields": 12,
+          "accuracy_percent": 83.33,
+          "cer_percent": 1.14,
+          "character_errors": 2,
+          "reference_characters": 175
+        }
+      },
+      "by_field": {
+        "company_name": {
+          "correct_fields": 8,
+          "total_fields": 8,
+          "accuracy_percent": 100.0
+        },
+        "tax_id": {
+          "correct_fields": 8,
+          "total_fields": 8,
+          "accuracy_percent": 100.0
+        },
+        "address": {
+          "correct_fields": 4,
+          "total_fields": 8,
+          "accuracy_percent": 50.0
+        }
+      },
+      "latency_seconds": {
+        "mean": 3.3118,
+        "median": 3.8392,
+        "max": 5.6066
+      },
+      "review": {
+        "accepted_documents": 0,
+        "review_required_documents": 8,
+        "accepted_with_errors": 0,
+        "accepted_field_accuracy": null
+      },
+      "ocr_calls": {
+        "fr_a_clean": 22,
+        "fr_a_stress": 6,
+        "fr_b_clean": 6,
+        "fr_b_stress": 6,
+        "ar_a_clean": 22,
+        "ar_a_stress": 22,
+        "ar_b_clean": 28,
+        "ar_b_stress": 28
+      }
+    },
+    "adaptive_best": {
+      "overall": {
+        "correct_fields": 20,
+        "total_fields": 24,
+        "accuracy_percent": 83.33,
+        "cer_percent": 1.14,
+        "character_errors": 4,
+        "reference_characters": 350,
+        "details": [
+          {
+            "document": "fr_a_clean",
+            "field": "company_name",
+            "expected": "Atlas Fictif",
+            "extracted": "Atlas Fictif",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_a_clean",
+            "field": "tax_id",
+            "expected": "4826190",
+            "extracted": "4826190",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_a_clean",
+            "field": "address",
+            "expected": "24 rue des Jasmins, Tunis",
+            "extracted": "24 rue des Jasmins, Tunis",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_a_stress",
+            "field": "company_name",
+            "expected": "Atlas Fictif",
+            "extracted": "Atlas Fictif",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_a_stress",
+            "field": "tax_id",
+            "expected": "4826190",
+            "extracted": "4826190",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_a_stress",
+            "field": "address",
+            "expected": "24 rue des Jasmins, Tunis",
+            "extracted": "24 rue des Jasmins, Tunis",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_clean",
+            "field": "company_name",
+            "expected": "Orion Mobilite",
+            "extracted": "Orion Mobilite",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_clean",
+            "field": "tax_id",
+            "expected": "0918374",
+            "extracted": "0918374",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_clean",
+            "field": "address",
+            "expected": "8 avenue des Pins, Ariana",
+            "extracted": "8 avenue des Pins, Ariana",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_stress",
+            "field": "company_name",
+            "expected": "Orion Mobilite",
+            "extracted": "Orion Mobilite",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_stress",
+            "field": "tax_id",
+            "expected": "0918374",
+            "extracted": "0918374",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_stress",
+            "field": "address",
+            "expected": "8 avenue des Pins, Ariana",
+            "extracted": "8 avenue des Pins, Ariana",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_a_clean",
+            "field": "company_name",
+            "expected": "شركة النور للنقل",
+            "extracted": "شركة النور للنقل",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_a_clean",
+            "field": "tax_id",
+            "expected": "3849207",
+            "extracted": "3849207",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_a_clean",
+            "field": "address",
+            "expected": "شارع الورد، أريانة",
+            "extracted": "شارع الورد؛ أريانة",
+            "correct": false,
+            "character_errors": 1
+          },
+          {
+            "document": "ar_a_stress",
+            "field": "company_name",
+            "expected": "شركة النور للنقل",
+            "extracted": "شركة النور للنقل",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_a_stress",
+            "field": "tax_id",
+            "expected": "3849207",
+            "extracted": "3849207",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_a_stress",
+            "field": "address",
+            "expected": "شارع الورد، أريانة",
+            "extracted": "شارع الوردء أريانة",
+            "correct": false,
+            "character_errors": 1
+          },
+          {
+            "document": "ar_b_clean",
+            "field": "company_name",
+            "expected": "مؤسسة النجمة للخدمات",
+            "extracted": "مؤسسة النجمة للخدمات",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_b_clean",
+            "field": "tax_id",
+            "expected": "0527618",
+            "extracted": "0527618",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_b_clean",
+            "field": "address",
+            "expected": "نهج الزيتون، تونس",
+            "extracted": "نهج الزيتون؛ تونس",
+            "correct": false,
+            "character_errors": 1
+          },
+          {
+            "document": "ar_b_stress",
+            "field": "company_name",
+            "expected": "مؤسسة النجمة للخدمات",
+            "extracted": "مؤسسة النجمة للخدمات",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_b_stress",
+            "field": "tax_id",
+            "expected": "0527618",
+            "extracted": "0527618",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_b_stress",
+            "field": "address",
+            "expected": "نهج الزيتون، تونس",
+            "extracted": "نهج الزيتون؛ تونس",
+            "correct": false,
+            "character_errors": 1
+          }
+        ]
+      },
+      "by_language": {
+        "fra": {
+          "correct_fields": 12,
+          "total_fields": 12,
+          "accuracy_percent": 100.0,
+          "cer_percent": 0.0,
+          "character_errors": 0,
+          "reference_characters": 180
+        },
+        "ara": {
+          "correct_fields": 8,
+          "total_fields": 12,
+          "accuracy_percent": 66.67,
+          "cer_percent": 2.35,
+          "character_errors": 4,
+          "reference_characters": 170
+        }
+      },
+      "by_condition": {
+        "clean": {
+          "correct_fields": 10,
+          "total_fields": 12,
+          "accuracy_percent": 83.33,
+          "cer_percent": 1.14,
+          "character_errors": 2,
+          "reference_characters": 175
+        },
+        "stress": {
+          "correct_fields": 10,
+          "total_fields": 12,
+          "accuracy_percent": 83.33,
+          "cer_percent": 1.14,
+          "character_errors": 2,
+          "reference_characters": 175
+        }
+      },
+      "by_field": {
+        "company_name": {
+          "correct_fields": 8,
+          "total_fields": 8,
+          "accuracy_percent": 100.0
+        },
+        "tax_id": {
+          "correct_fields": 8,
+          "total_fields": 8,
+          "accuracy_percent": 100.0
+        },
+        "address": {
+          "correct_fields": 4,
+          "total_fields": 8,
+          "accuracy_percent": 50.0
+        }
+      },
+      "latency_seconds": {
+        "mean": 4.0994,
+        "median": 5.3049,
+        "max": 6.0577
+      },
+      "review": {
+        "accepted_documents": 0,
+        "review_required_documents": 8,
+        "accepted_with_errors": 0,
+        "accepted_field_accuracy": null
+      },
+      "ocr_calls": {
+        "fr_a_clean": 22,
+        "fr_a_stress": 6,
+        "fr_b_clean": 6,
+        "fr_b_stress": 6,
+        "ar_a_clean": 22,
+        "ar_a_stress": 22,
+        "ar_b_clean": 28,
+        "ar_b_stress": 28
+      }
+    }
+  },
+  "best_arabic_model_sha256": "ab9d157d8e38ca00e7e39c7d5363a5239e053f5b0dbdb3167dde9d8124335896"
+}

@@ -1,0 +1,431 @@
+{
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "opencv": "4.13.0",
+    "pillow": "12.3.0",
+    "pytesseract": "0.3.13",
+    "tesseract": "5.5.3.20260724",
+    "languages": [
+      "afr",
+      "amh",
+      "ara",
+      "asm",
+      "aze",
+      "aze_cyrl",
+      "bel",
+      "ben",
+      "bod",
+      "bos",
+      "bre",
+      "bul",
+      "cat",
+      "ceb",
+      "ces",
+      "chi_sim",
+      "chi_sim_vert",
+      "chi_tra",
+      "chi_tra_vert",
+      "chr",
+      "cos",
+      "cym",
+      "dan",
+      "deu",
+      "deu_latf",
+      "div",
+      "dzo",
+      "ell",
+      "eng",
+      "enm",
+      "epo",
+      "equ",
+      "est",
+      "eus",
+      "fao",
+      "fas",
+      "fil",
+      "fin",
+      "fra",
+      "frm",
+      "fry",
+      "gla",
+      "gle",
+      "glg",
+      "grc",
+      "guj",
+      "hat",
+      "heb",
+      "hin",
+      "hrv",
+      "hun",
+      "hye",
+      "iku",
+      "ind",
+      "isl",
+      "ita",
+      "ita_old",
+      "jav",
+      "jpn",
+      "jpn_vert",
+      "kan",
+      "kat",
+      "kat_old",
+      "kaz",
+      "khm",
+      "kir",
+      "kmr",
+      "kor",
+      "lao",
+      "lat",
+      "lav",
+      "lit",
+      "ltz",
+      "mal",
+      "mar",
+      "mkd",
+      "mlt",
+      "mon",
+      "mri",
+      "msa",
+      "mya",
+      "nep",
+      "nld",
+      "nor",
+      "oci",
+      "ori",
+      "pan",
+      "pol",
+      "por",
+      "pus",
+      "que",
+      "ron",
+      "rus",
+      "san",
+      "sin",
+      "slk",
+      "slv",
+      "snd",
+      "spa",
+      "spa_old",
+      "sqi",
+      "srp",
+      "srp_latn",
+      "sun",
+      "swa",
+      "swe",
+      "syr",
+      "tam",
+      "tat",
+      "tel",
+      "tgk",
+      "tha",
+      "tir",
+      "ton",
+      "tur",
+      "uig",
+      "ukr",
+      "urd",
+      "uzb",
+      "uzb_cyrl",
+      "vie",
+      "yid",
+      "yor"
+    ],
+    "omp_thread_limit": "1"
+  },
+  "dataset": {
+    "development": false,
+    "images": 8,
+    "source": "holdout_windows\\documents",
+    "sha256": {
+      "fr_c_clean": "a8aa8a7301483e5726db7dc90a487969d6603150f08ed17d8ce645d1fa8d2533",
+      "fr_c_stress": "f2c3e8b5f2686c990098fcc6f8064550716d78681c18d4b0f92a17329b0ba583",
+      "fr_d_clean": "d71872dc7658f81339e880a290368202b441ef2f18f212505de8566bc3456050",
+      "fr_d_stress": "7ed93da16004090aed33a9340b7d3ad83e0c86056cdc4e75d6bc237a53e621a3",
+      "ar_c_clean": "bcee66ba32da98a9ea23461baa311ee4e402b709de55641aa9a9401f7537ae31",
+      "ar_c_stress": "f60cd7cb8e567b5f911581dc2bf616bc3ee90000e81b81825362e1404661099f",
+      "ar_d_clean": "07521c07d0178137d01e1a2bbed6c43ae7d4a151e61fd57d37bb643b06cee53e",
+      "ar_d_stress": "7865cef619983bc67c15c54318611b1f4cc66115b332059ef3726119b867e2d1"
+    }
+  },
+  "modes": {
+    "adaptive": {
+      "overall": {
+        "correct_fields": 19,
+        "total_fields": 24,
+        "accuracy_percent": 79.17,
+        "cer_percent": 1.39,
+        "character_errors": 5,
+        "reference_characters": 360,
+        "details": [
+          {
+            "document": "fr_c_clean",
+            "field": "company_name",
+            "expected": "Fiction Verger",
+            "extracted": "Fiction Verger",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_c_clean",
+            "field": "tax_id",
+            "expected": "0713842",
+            "extracted": "0713842",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_c_clean",
+            "field": "address",
+            "expected": "16 rue des Fleurs, Sfax",
+            "extracted": "16 rue des Fleurs, Sfax",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_c_stress",
+            "field": "company_name",
+            "expected": "Fiction Verger",
+            "extracted": "Fiction Verger",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_c_stress",
+            "field": "tax_id",
+            "expected": "0713842",
+            "extracted": "0713842",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_c_stress",
+            "field": "address",
+            "expected": "16 rue des Fleurs, Sfax",
+            "extracted": "16 rue des Fleurs, Sfax",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_d_clean",
+            "field": "company_name",
+            "expected": "Transit Imaginaire",
+            "extracted": "Transit Imaginaire",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_d_clean",
+            "field": "tax_id",
+            "expected": "6290418",
+            "extracted": "6290418",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_d_clean",
+            "field": "address",
+            "expected": "5 avenue du Lac, Tunis",
+            "extracted": "5 avenue du Lac, Tunis",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_d_stress",
+            "field": "company_name",
+            "expected": "Transit Imaginaire",
+            "extracted": "Transit Imaginaire",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_d_stress",
+            "field": "tax_id",
+            "expected": "6290418",
+            "extracted": "6290418",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_d_stress",
+            "field": "address",
+            "expected": "5 avenue du Lac, Tunis",
+            "extracted": "5 avenue du Lac, Tunis",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_c_clean",
+            "field": "company_name",
+            "expected": "شركة السحاب للخدمات",
+            "extracted": "شركة السحاب للخدمات",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_c_clean",
+            "field": "tax_id",
+            "expected": "0861935",
+            "extracted": "0861935",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_c_clean",
+            "field": "address",
+            "expected": "شارع النخيل، صفاقس",
+            "extracted": "شارع النخيل» صفاقس",
+            "correct": false,
+            "character_errors": 1
+          },
+          {
+            "document": "ar_c_stress",
+            "field": "company_name",
+            "expected": "شركة السحاب للخدمات",
+            "extracted": "شركة السحاب للخدمات",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_c_stress",
+            "field": "tax_id",
+            "expected": "0861935",
+            "extracted": "0861935",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_c_stress",
+            "field": "address",
+            "expected": "شارع النخيل، صفاقس",
+            "extracted": "شارع النخيل» صفاقس",
+            "correct": false,
+            "character_errors": 1
+          },
+          {
+            "document": "ar_d_clean",
+            "field": "company_name",
+            "expected": "مؤسسة البستان للنقل",
+            "extracted": "مؤسسة البستان للنقل",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_d_clean",
+            "field": "tax_id",
+            "expected": "9316720",
+            "extracted": "9316720",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_d_clean",
+            "field": "address",
+            "expected": "نهج البرتقال، بنزرت",
+            "extracted": "نهج البرتقال» بنزرت",
+            "correct": false,
+            "character_errors": 1
+          },
+          {
+            "document": "ar_d_stress",
+            "field": "company_name",
+            "expected": "مؤسسة البستان للنقل",
+            "extracted": "مؤسسة البستان للنقل.",
+            "correct": false,
+            "character_errors": 1
+          },
+          {
+            "document": "ar_d_stress",
+            "field": "tax_id",
+            "expected": "9316720",
+            "extracted": "9316720",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_d_stress",
+            "field": "address",
+            "expected": "نهج البرتقال، بنزرت",
+            "extracted": "نهج البرتقال» بنزرت",
+            "correct": false,
+            "character_errors": 1
+          }
+        ]
+      },
+      "by_language": {
+        "fra": {
+          "correct_fields": 12,
+          "total_fields": 12,
+          "accuracy_percent": 100.0,
+          "cer_percent": 0.0,
+          "character_errors": 0,
+          "reference_characters": 182
+        },
+        "ara": {
+          "correct_fields": 7,
+          "total_fields": 12,
+          "accuracy_percent": 58.33,
+          "cer_percent": 2.81,
+          "character_errors": 5,
+          "reference_characters": 178
+        }
+      },
+      "by_condition": {
+        "clean": {
+          "correct_fields": 10,
+          "total_fields": 12,
+          "accuracy_percent": 83.33,
+          "cer_percent": 1.11,
+          "character_errors": 2,
+          "reference_characters": 180
+        },
+        "stress": {
+          "correct_fields": 9,
+          "total_fields": 12,
+          "accuracy_percent": 75.0,
+          "cer_percent": 1.67,
+          "character_errors": 3,
+          "reference_characters": 180
+        }
+      },
+      "by_field": {
+        "company_name": {
+          "correct_fields": 7,
+          "total_fields": 8,
+          "accuracy_percent": 87.5
+        },
+        "tax_id": {
+          "correct_fields": 8,
+          "total_fields": 8,
+          "accuracy_percent": 100.0
+        },
+        "address": {
+          "correct_fields": 4,
+          "total_fields": 8,
+          "accuracy_percent": 50.0
+        }
+      },
+      "latency_seconds": {
+        "mean": 3.8984,
+        "median": 4.2705,
+        "max": 6.0508
+      },
+      "review": {
+        "accepted_documents": 0,
+        "review_required_documents": 8,
+        "accepted_with_errors": 0,
+        "accepted_field_accuracy": null
+      },
+      "ocr_calls": {
+        "fr_c_clean": 6,
+        "fr_c_stress": 6,
+        "fr_d_clean": 12,
+        "fr_d_stress": 6,
+        "ar_c_clean": 28,
+        "ar_c_stress": 28,
+        "ar_d_clean": 28,
+        "ar_d_stress": 28
+      }
+    }
+  }
+}

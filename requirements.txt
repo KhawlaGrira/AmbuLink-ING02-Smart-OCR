@@ -1,0 +1,5 @@
+Pillow==12.3.0
+pytesseract==0.3.13
+opencv-python==4.13.0.92
+numpy==2.3.5
+pytest==9.0.2

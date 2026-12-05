@@ -1,0 +1,687 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "opencv": "4.13.0",
+    "pillow": "12.3.0",
+    "pytesseract": "0.3.13",
+    "tesseract": "5.5.0",
+    "languages": [
+      "afr",
+      "amh",
+      "ara",
+      "asm",
+      "aze",
+      "aze_cyrl",
+      "bel",
+      "ben",
+      "bod",
+      "bos",
+      "bre",
+      "bul",
+      "cat",
+      "ceb",
+      "ces",
+      "chi_sim",
+      "chi_sim_vert",
+      "chi_tra",
+      "chi_tra_vert",
+      "chr",
+      "cos",
+      "cym",
+      "dan",
+      "deu",
+      "div",
+      "dzo",
+      "ell",
+      "eng",
+      "enm",
+      "epo",
+      "est",
+      "eus",
+      "fao",
+      "fas",
+      "fil",
+      "fin",
+      "fra",
+      "frk",
+      "frm",
+      "fry",
+      "gla",
+      "gle",
+      "glg",
+      "grc",
+      "guj",
+      "hat",
+      "heb",
+      "hin",
+      "hrv",
+      "hun",
+      "hye",
+      "iku",
+      "ind",
+      "isl",
+      "ita",
+      "ita_old",
+      "jav",
+      "jpn",
+      "jpn_vert",
+      "kan",
+      "kat",
+      "kat_old",
+      "kaz",
+      "khm",
+      "kir",
+      "kmr",
+      "kor",
+      "kor_vert",
+      "lao",
+      "lat",
+      "lav",
+      "lit",
+      "ltz",
+      "mal",
+      "mar",
+      "mkd",
+      "mlt",
+      "mon",
+      "mri",
+      "msa",
+      "mya",
+      "nep",
+      "nld",
+      "nor",
+      "oci",
+      "ori",
+      "osd",
+      "pan",
+      "pol",
+      "por",
+      "pus",
+      "que",
+      "ron",
+      "rus",
+      "san",
+      "sin",
+      "slk",
+      "slv",
+      "snd",
+      "spa",
+      "spa_old",
+      "sqi",
+      "srp",
+      "srp_latn",
+      "sun",
+      "swa",
+      "swe",
+      "syr",
+      "tam",
+      "tat",
+      "tel",
+      "tgk",
+      "tha",
+      "tir",
+      "ton",
+      "tur",
+      "uig",
+      "ukr",
+      "urd",
+      "uzb",
+      "uzb_cyrl",
+      "vie",
+      "yid",
+      "yor"
+    ],
+    "omp_thread_limit": "1"
+  },
+  "dataset": {
+    "unique_documents": 4,
+    "images": 8,
+    "fields_per_image": 3,
+    "stress_variants_are_paired": true,
+    "stress_transform": "900x600, Gaussian blur radius 0.7, JPEG quality 45",
+    "template": "same fixed layout as development set",
+    "fonts": {
+      "fra": "DejaVuSans.ttf",
+      "ara": "NotoSansArabic-Regular.ttf"
+    }
+  },
+  "modes": {
+    "baseline": {
+      "overall": {
+        "correct_fields": 20,
+        "total_fields": 24,
+        "accuracy_percent": 83.33,
+        "cer_percent": 1.14,
+        "character_errors": 4,
+        "reference_characters": 350,
+        "details": [
+          {
+            "document": "fr_a_clean",
+            "field": "company_name",
+            "expected": "Atlas Fictif",
+            "extracted": "Atlas Fictif",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_a_clean",
+            "field": "tax_id",
+            "expected": "4826190",
+            "extracted": "4826190",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_a_clean",
+            "field": "address",
+            "expected": "24 rue des Jasmins, Tunis",
+            "extracted": "24 rue des Jasmins, Tunis",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_a_stress",
+            "field": "company_name",
+            "expected": "Atlas Fictif",
+            "extracted": "Atlas Fictif",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_a_stress",
+            "field": "tax_id",
+            "expected": "4826190",
+            "extracted": "4826190",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_a_stress",
+            "field": "address",
+            "expected": "24 rue des Jasmins, Tunis",
+            "extracted": "24 rue des Jasmins, Tunis",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_clean",
+            "field": "company_name",
+            "expected": "Orion Mobilite",
+            "extracted": "Orion Mobilite",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_clean",
+            "field": "tax_id",
+            "expected": "0918374",
+            "extracted": "0918374",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_clean",
+            "field": "address",
+            "expected": "8 avenue des Pins, Ariana",
+            "extracted": "8 avenue des Pins, Ariana",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_stress",
+            "field": "company_name",
+            "expected": "Orion Mobilite",
+            "extracted": "Orion Mobilite",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_stress",
+            "field": "tax_id",
+            "expected": "0918374",
+            "extracted": "0918374",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_stress",
+            "field": "address",
+            "expected": "8 avenue des Pins, Ariana",
+            "extracted": "8 avenue des Pins, Ariana",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_a_clean",
+            "field": "company_name",
+            "expected": "شركة النور للنقل",
+            "extracted": "شركة النور للنقل",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_a_clean",
+            "field": "tax_id",
+            "expected": "3849207",
+            "extracted": "3849207",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_a_clean",
+            "field": "address",
+            "expected": "شارع الورد، أريانة",
+            "extracted": "شارع الوردء أريانة",
+            "correct": false,
+            "character_errors": 1
+          },
+          {
+            "document": "ar_a_stress",
+            "field": "company_name",
+            "expected": "شركة النور للنقل",
+            "extracted": "شركة النور للنقل",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_a_stress",
+            "field": "tax_id",
+            "expected": "3849207",
+            "extracted": "3849207",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_a_stress",
+            "field": "address",
+            "expected": "شارع الورد، أريانة",
+            "extracted": "شارع الوردء أريانة",
+            "correct": false,
+            "character_errors": 1
+          },
+          {
+            "document": "ar_b_clean",
+            "field": "company_name",
+            "expected": "مؤسسة النجمة للخدمات",
+            "extracted": "مؤسسة النجمة للخدمات",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_b_clean",
+            "field": "tax_id",
+            "expected": "0527618",
+            "extracted": "0527618",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_b_clean",
+            "field": "address",
+            "expected": "نهج الزيتون، تونس",
+            "extracted": "نهج الزيتون. تونس",
+            "correct": false,
+            "character_errors": 1
+          },
+          {
+            "document": "ar_b_stress",
+            "field": "company_name",
+            "expected": "مؤسسة النجمة للخدمات",
+            "extracted": "مؤسسة النجمة للخدمات",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_b_stress",
+            "field": "tax_id",
+            "expected": "0527618",
+            "extracted": "0527618",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_b_stress",
+            "field": "address",
+            "expected": "نهج الزيتون، تونس",
+            "extracted": "نهج الزيتون. تونس",
+            "correct": false,
+            "character_errors": 1
+          }
+        ]
+      },
+      "by_language": {
+        "fra": {
+          "correct_fields": 12,
+          "total_fields": 12,
+          "accuracy_percent": 100.0,
+          "cer_percent": 0.0,
+          "character_errors": 0,
+          "reference_characters": 180
+        },
+        "ara": {
+          "correct_fields": 8,
+          "total_fields": 12,
+          "accuracy_percent": 66.67,
+          "cer_percent": 2.35,
+          "character_errors": 4,
+          "reference_characters": 170
+        }
+      },
+      "by_condition": {
+        "clean": {
+          "correct_fields": 10,
+          "total_fields": 12,
+          "accuracy_percent": 83.33,
+          "cer_percent": 1.14,
+          "character_errors": 2,
+          "reference_characters": 175
+        },
+        "stress": {
+          "correct_fields": 10,
+          "total_fields": 12,
+          "accuracy_percent": 83.33,
+          "cer_percent": 1.14,
+          "character_errors": 2,
+          "reference_characters": 175
+        }
+      },
+      "by_field": {
+        "company_name": {
+          "correct_fields": 8,
+          "total_fields": 8,
+          "accuracy_percent": 100.0
+        },
+        "tax_id": {
+          "correct_fields": 8,
+          "total_fields": 8,
+          "accuracy_percent": 100.0
+        },
+        "address": {
+          "correct_fields": 4,
+          "total_fields": 8,
+          "accuracy_percent": 50.0
+        }
+      },
+      "latency_seconds": {
+        "mean": 0.2377,
+        "median": 0.242,
+        "max": 0.3
+      },
+      "review": {
+        "accepted_documents": 0,
+        "review_required_documents": 8,
+        "accepted_with_errors": 0,
+        "accepted_field_accuracy": null
+      }
+    },
+    "processed": {
+      "overall": {
+        "correct_fields": 20,
+        "total_fields": 24,
+        "accuracy_percent": 83.33,
+        "cer_percent": 1.14,
+        "character_errors": 4,
+        "reference_characters": 350,
+        "details": [
+          {
+            "document": "fr_a_clean",
+            "field": "company_name",
+            "expected": "Atlas Fictif",
+            "extracted": "Atlas Fictif",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_a_clean",
+            "field": "tax_id",
+            "expected": "4826190",
+            "extracted": "4826190",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_a_clean",
+            "field": "address",
+            "expected": "24 rue des Jasmins, Tunis",
+            "extracted": "24 rue des Jasmins, Tunis",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_a_stress",
+            "field": "company_name",
+            "expected": "Atlas Fictif",
+            "extracted": "Atlas Fictif",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_a_stress",
+            "field": "tax_id",
+            "expected": "4826190",
+            "extracted": "4826190",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_a_stress",
+            "field": "address",
+            "expected": "24 rue des Jasmins, Tunis",
+            "extracted": "24 rue des Jasmins, Tunis",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_clean",
+            "field": "company_name",
+            "expected": "Orion Mobilite",
+            "extracted": "Orion Mobilite",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_clean",
+            "field": "tax_id",
+            "expected": "0918374",
+            "extracted": "0918374",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_clean",
+            "field": "address",
+            "expected": "8 avenue des Pins, Ariana",
+            "extracted": "8 avenue des Pins, Ariana",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_stress",
+            "field": "company_name",
+            "expected": "Orion Mobilite",
+            "extracted": "Orion Mobilite",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_stress",
+            "field": "tax_id",
+            "expected": "0918374",
+            "extracted": "0918374",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "fr_b_stress",
+            "field": "address",
+            "expected": "8 avenue des Pins, Ariana",
+            "extracted": "8 avenue des Pins, Ariana",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_a_clean",
+            "field": "company_name",
+            "expected": "شركة النور للنقل",
+            "extracted": "شركة النور للنقل",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_a_clean",
+            "field": "tax_id",
+            "expected": "3849207",
+            "extracted": "3849207",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_a_clean",
+            "field": "address",
+            "expected": "شارع الورد، أريانة",
+            "extracted": "شارع الوردء أريانة",
+            "correct": false,
+            "character_errors": 1
+          },
+          {
+            "document": "ar_a_stress",
+            "field": "company_name",
+            "expected": "شركة النور للنقل",
+            "extracted": "شركة النور للنقل",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_a_stress",
+            "field": "tax_id",
+            "expected": "3849207",
+            "extracted": "3849207",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_a_stress",
+            "field": "address",
+            "expected": "شارع الورد، أريانة",
+            "extracted": "شارع الوردء أريانة",
+            "correct": false,
+            "character_errors": 1
+          },
+          {
+            "document": "ar_b_clean",
+            "field": "company_name",
+            "expected": "مؤسسة النجمة للخدمات",
+            "extracted": "مؤسسة النجمة للخدمات",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_b_clean",
+            "field": "tax_id",
+            "expected": "0527618",
+            "extracted": "0527618",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_b_clean",
+            "field": "address",
+            "expected": "نهج الزيتون، تونس",
+            "extracted": "نهج الزيتون. تونس",
+            "correct": false,
+            "character_errors": 1
+          },
+          {
+            "document": "ar_b_stress",
+            "field": "company_name",
+            "expected": "مؤسسة النجمة للخدمات",
+            "extracted": "مؤسسة النجمة للخدمات",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_b_stress",
+            "field": "tax_id",
+            "expected": "0527618",
+            "extracted": "0527618",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "ar_b_stress",
+            "field": "address",
+            "expected": "نهج الزيتون، تونس",
+            "extracted": "نهج الزيتون. تونس",
+            "correct": false,
+            "character_errors": 1
+          }
+        ]
+      },
+      "by_language": {
+        "fra": {
+          "correct_fields": 12,
+          "total_fields": 12,
+          "accuracy_percent": 100.0,
+          "cer_percent": 0.0,
+          "character_errors": 0,
+          "reference_characters": 180
+        },
+        "ara": {
+          "correct_fields": 8,
+          "total_fields": 12,
+          "accuracy_percent": 66.67,
+          "cer_percent": 2.35,
+          "character_errors": 4,
+          "reference_characters": 170
+        }
+      },
+      "by_condition": {
+        "clean": {
+          "correct_fields": 10,
+          "total_fields": 12,
+          "accuracy_percent": 83.33,
+          "cer_percent": 1.14,
+          "character_errors": 2,
+          "reference_characters": 175
+        },
+        "stress": {
+          "correct_fields": 10,
+          "total_fields": 12,
+          "accuracy_percent": 83.33,
+          "cer_percent": 1.14,
+          "character_errors": 2,
+          "reference_characters": 175
+        }
+      },
+      "by_field": {
+        "company_name": {
+          "correct_fields": 8,
+          "total_fields": 8,
+          "accuracy_percent": 100.0
+        },
+        "tax_id": {
+          "correct_fields": 8,
+          "total_fields": 8,
+          "accuracy_percent": 100.0
+        },
+        "address": {
+          "correct_fields": 4,
+          "total_fields": 8,
+          "accuracy_percent": 50.0
+        }
+      },
+      "latency_seconds": {
+        "mean": 0.2129,
+        "median": 0.2174,
+        "max": 0.2734
+      },
+      "review": {
+        "accepted_documents": 0,
+        "review_required_documents": 8,
+        "accepted_with_errors": 0,
+        "accepted_field_accuracy": null
+      }
+    }
+  }
+}

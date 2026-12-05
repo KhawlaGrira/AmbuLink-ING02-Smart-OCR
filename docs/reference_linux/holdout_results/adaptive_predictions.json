@@ -1,0 +1,1633 @@
+{
+  "fr_c_clean": {
+    "schema_version": "1.1",
+    "source": {
+      "file": "fr_c_clean.png",
+      "language": "fra",
+      "width": 1200,
+      "height": 800,
+      "sha256": "8ecd1888ab91fc8860985180c926424f64c5bb28faeca9377b2b377cf13197b8"
+    },
+    "mode": "adaptive",
+    "extracted": {
+      "company_name": "Fiction Verger",
+      "tax_id": "0713842",
+      "address": "16 rue des Fleurs, Sfax"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "Adaptive early stop: untested alternatives; review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "Fiction Verger",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "tax_id": {
+          "value": "0713842",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "address": {
+          "value": "16 rue des Fleurs, Sfax",
+          "confidence": 95.63157894736842,
+          "format_valid": true,
+          "candidate_count": 2
+        }
+      }
+    },
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "Fiction Verger",
+          "value": "Fiction Verger",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "Fiction Verger",
+          "value": "Fiction Verger",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "fra"
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "0713842",
+          "value": "0713842",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "0713842",
+          "value": "0713842",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "eng"
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "16 rue des Fleurs, Sfax",
+          "value": "16 rue des Fleurs, Sfax",
+          "confidence": 95.36842105263158,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "16 rue des Fleurs, Sfax",
+          "value": "16 rue des Fleurs, Sfax",
+          "confidence": 95.63157894736842,
+          "format_valid": true,
+          "selected": true,
+          "model": "fra"
+        }
+      ]
+    },
+    "ocr_calls": 6,
+    "early_stopped_fields": [
+      "company_name",
+      "tax_id",
+      "address"
+    ],
+    "latency_seconds": 0.6799
+  },
+  "fr_c_stress": {
+    "schema_version": "1.1",
+    "source": {
+      "file": "fr_c_stress.jpg",
+      "language": "fra",
+      "width": 900,
+      "height": 600,
+      "sha256": "7ed8893c379c61bd9ba1a57d6aecfb4b03a09d734b90c7acab2b9597ff5de616"
+    },
+    "mode": "adaptive",
+    "extracted": {
+      "company_name": "Fiction Verger",
+      "tax_id": "0713842",
+      "address": "16 rue des Fleurs, Sfax"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "Adaptive early stop: untested alternatives; review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "Fiction Verger",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "tax_id": {
+          "value": "0713842",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "address": {
+          "value": "16 rue des Fleurs, Sfax",
+          "confidence": 95.63157894736842,
+          "format_valid": true,
+          "candidate_count": 2
+        }
+      }
+    },
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "Fiction Verger",
+          "value": "Fiction Verger",
+          "confidence": 95.46153846153847,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "Fiction Verger",
+          "value": "Fiction Verger",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "fra"
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "0713842",
+          "value": "0713842",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "0713842",
+          "value": "0713842",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "eng"
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "16 rue des Fleurs, Sfax",
+          "value": "16 rue des Fleurs, Sfax",
+          "confidence": 94.94736842105263,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "16 rue des Fleurs, Sfax",
+          "value": "16 rue des Fleurs, Sfax",
+          "confidence": 95.63157894736842,
+          "format_valid": true,
+          "selected": true,
+          "model": "fra"
+        }
+      ]
+    },
+    "ocr_calls": 6,
+    "early_stopped_fields": [
+      "company_name",
+      "tax_id",
+      "address"
+    ],
+    "latency_seconds": 0.6574
+  },
+  "fr_d_clean": {
+    "schema_version": "1.1",
+    "source": {
+      "file": "fr_d_clean.png",
+      "language": "fra",
+      "width": 1200,
+      "height": 800,
+      "sha256": "8504d15a7d7405bc20dfc7f1251575b1db494d700bb3eb501ac3c5bdec748a61"
+    },
+    "mode": "adaptive",
+    "extracted": {
+      "company_name": "Transit Imaginaire",
+      "tax_id": "6290418",
+      "address": "5 avenue du Lac, Tunis"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "Adaptive early stop: untested alternatives; review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "Transit Imaginaire",
+          "confidence": 95.41176470588235,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "tax_id": {
+          "value": "6290418",
+          "confidence": 95.0,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "address": {
+          "value": "5 avenue du Lac, Tunis",
+          "confidence": 95.44444444444444,
+          "format_valid": true,
+          "candidate_count": 2
+        }
+      }
+    },
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "Transit Imaginaire",
+          "value": "Transit Imaginaire",
+          "confidence": 95.41176470588235,
+          "format_valid": true,
+          "selected": true,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "Transit Imaginaire",
+          "value": "Transit Imaginaire",
+          "confidence": 94.41176470588235,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "6290418",
+          "value": "6290418",
+          "confidence": 94.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "6290418",
+          "value": "6290418",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "eng"
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "5 avenue du Lac, Tunis",
+          "value": "5 avenue du Lac, Tunis",
+          "confidence": 95.44444444444444,
+          "format_valid": true,
+          "selected": true,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "5 avenue du Lac, Tunis",
+          "value": "5 avenue du Lac, Tunis",
+          "confidence": 94.5,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        }
+      ]
+    },
+    "ocr_calls": 6,
+    "early_stopped_fields": [
+      "company_name",
+      "tax_id",
+      "address"
+    ],
+    "latency_seconds": 0.6423
+  },
+  "fr_d_stress": {
+    "schema_version": "1.1",
+    "source": {
+      "file": "fr_d_stress.jpg",
+      "language": "fra",
+      "width": 900,
+      "height": 600,
+      "sha256": "a68df3063f5a56a0b675d7e14b36212f8aed9edcbf5ef7ec3a749d8a9621beef"
+    },
+    "mode": "adaptive",
+    "extracted": {
+      "company_name": "Transit Imaginaire",
+      "tax_id": "6290418",
+      "address": "5 avenue du Lac, Tunis"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "Adaptive early stop: untested alternatives; review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "Transit Imaginaire",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "tax_id": {
+          "value": "6290418",
+          "confidence": 95.0,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "address": {
+          "value": "5 avenue du Lac, Tunis",
+          "confidence": 95.33333333333333,
+          "format_valid": true,
+          "candidate_count": 2
+        }
+      }
+    },
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "Transit Imaginaire",
+          "value": "Transit Imaginaire",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "Transit Imaginaire",
+          "value": "Transit Imaginaire",
+          "confidence": 93.82352941176471,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "6290418",
+          "value": "6290418",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "6290418",
+          "value": "6290418",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "5 avenue du Lac, Tunis",
+          "value": "5 avenue du Lac, Tunis",
+          "confidence": 95.05555555555556,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "5 avenue du Lac, Tunis",
+          "value": "5 avenue du Lac, Tunis",
+          "confidence": 95.33333333333333,
+          "format_valid": true,
+          "selected": true,
+          "model": "fra"
+        }
+      ]
+    },
+    "ocr_calls": 6,
+    "early_stopped_fields": [
+      "company_name",
+      "tax_id",
+      "address"
+    ],
+    "latency_seconds": 0.6915
+  },
+  "ar_c_clean": {
+    "schema_version": "1.1",
+    "source": {
+      "file": "ar_c_clean.png",
+      "language": "ara",
+      "width": 1200,
+      "height": 800,
+      "sha256": "6b35df9eb0dd39f120eb4d89647d1623eee4e4ea547bc713395ab5ef05bc6597"
+    },
+    "mode": "adaptive",
+    "extracted": {
+      "company_name": "شركة السحاب للخدمات",
+      "tax_id": "0861935",
+      "address": "شارع النخيل. صفاقس"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "address: OCR candidates disagree; manual review recommended",
+        "Adaptive early stop: untested alternatives; review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "شركة السحاب للخدمات",
+          "confidence": 91.23529411764706,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "tax_id": {
+          "value": "0861935",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 12
+        },
+        "address": {
+          "value": "شارع النخيل. صفاقس",
+          "confidence": 86.375,
+          "format_valid": true,
+          "candidate_count": 8
+        }
+      }
+    },
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "شركة السحاب للخدمات",
+          "value": "شركة السحاب للخدمات",
+          "confidence": 91.23529411764706,
+          "format_valid": true,
+          "selected": true,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "شركة السحاب للخدمات",
+          "value": "شركة السحاب للخدمات",
+          "confidence": 90.82352941176471,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "original",
+          "psm": 8,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 52.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 52.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 8,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 24.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 24.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 8,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 33.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 33.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 0.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 0.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "شان التخيل صفاقس ‎00000١‏",
+          "value": "شان التخيل صفاقس 000001",
+          "confidence": 29.428571428571427,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "شارع النخيل. صفاقس",
+          "value": "شارع النخيل. صفاقس",
+          "confidence": 42.6875,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "شارع النخيل. صفاقس",
+          "value": "شارع النخيل. صفاقس",
+          "confidence": 52.1875,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "شارع النخيل. صفاقس",
+          "value": "شارع النخيل. صفاقس",
+          "confidence": 82.5,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "شارع النخيل. صفاقس",
+          "value": "شارع النخيل. صفاقس",
+          "confidence": 86.375,
+          "format_valid": true,
+          "selected": true,
+          "model": "ara"
+        }
+      ]
+    },
+    "ocr_calls": 22,
+    "early_stopped_fields": [
+      "company_name"
+    ],
+    "latency_seconds": 1.5727
+  },
+  "ar_c_stress": {
+    "schema_version": "1.1",
+    "source": {
+      "file": "ar_c_stress.jpg",
+      "language": "ara",
+      "width": 900,
+      "height": 600,
+      "sha256": "4c46ec170e8c29651f77d1e575747270325e5bd77540093e6c65bf75c85f45a6"
+    },
+    "mode": "adaptive",
+    "extracted": {
+      "company_name": "شركة السحاب للخدمات",
+      "tax_id": "0861935",
+      "address": "شارع النخيل. صفاقس"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "address: OCR candidates disagree; manual review recommended",
+        "Adaptive early stop: untested alternatives; review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "شركة السحاب للخدمات",
+          "confidence": 91.41176470588235,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "tax_id": {
+          "value": "0861935",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 12
+        },
+        "address": {
+          "value": "شارع النخيل. صفاقس",
+          "confidence": 88.875,
+          "format_valid": true,
+          "candidate_count": 8
+        }
+      }
+    },
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "شركة السحاب للخدمات",
+          "value": "شركة السحاب للخدمات",
+          "confidence": 91.41176470588235,
+          "format_valid": true,
+          "selected": true,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "شركة السحاب للخدمات",
+          "value": "شركة السحاب للخدمات",
+          "confidence": 91.29411764705883,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "eng"
+        },
+        {
+          "variant": "original",
+          "psm": 8,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 53.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 53.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 8,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 15.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 15.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 8,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 7.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 7.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "0861935",
+          "value": "0861935",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "هايو الف ضضم 00000001",
+          "value": "هايو الف ضضم 00000001",
+          "confidence": 20.166666666666668,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "شارع النخيل. صفاقس",
+          "value": "شارع النخيل. صفاقس",
+          "confidence": 64.8125,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "شارع النخيل. صفاقس",
+          "value": "شارع النخيل. صفاقس",
+          "confidence": 62.4375,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "شارع النخيل. صفاقس",
+          "value": "شارع النخيل. صفاقس",
+          "confidence": 88.875,
+          "format_valid": true,
+          "selected": true,
+          "model": "ara"
+        }
+      ]
+    },
+    "ocr_calls": 22,
+    "early_stopped_fields": [
+      "company_name"
+    ],
+    "latency_seconds": 1.5288
+  },
+  "ar_d_clean": {
+    "schema_version": "1.1",
+    "source": {
+      "file": "ar_d_clean.png",
+      "language": "ara",
+      "width": 1200,
+      "height": 800,
+      "sha256": "53edf4d520b26b038cb7ac04952088742d0c45337c6df3d6d9043c7499a170ec"
+    },
+    "mode": "adaptive",
+    "extracted": {
+      "company_name": "مؤسسة البستان للنقا",
+      "tax_id": "9316720",
+      "address": "نهج البرتقال. بنزرت"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "tax_id: OCR candidates disagree; manual review recommended",
+        "address: OCR candidates disagree; manual review recommended",
+        "Adaptive early stop: untested alternatives; review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "مؤسسة البستان للنقا",
+          "confidence": 91.41176470588235,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "tax_id": {
+          "value": "9316720",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 12
+        },
+        "address": {
+          "value": "نهج البرتقال. بنزرت",
+          "confidence": 83.29411764705883,
+          "format_valid": true,
+          "candidate_count": 8
+        }
+      }
+    },
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "مؤسسة البستان للنقا",
+          "value": "مؤسسة البستان للنقا",
+          "confidence": 91.41176470588235,
+          "format_valid": true,
+          "selected": true,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "مؤسسة البستان للنقا",
+          "value": "مؤسسة البستان للنقا",
+          "confidence": 91.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "9316720",
+          "value": "9316720",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "eng"
+        },
+        {
+          "variant": "original",
+          "psm": 8,
+          "raw_text": "9816720",
+          "value": "9816720",
+          "confidence": 44.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "9816720",
+          "value": "9816720",
+          "confidence": 44.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "9316720",
+          "value": "9316720",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 8,
+          "raw_text": "9316720",
+          "value": "9316720",
+          "confidence": 63.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "9316720",
+          "value": "9316720",
+          "confidence": 63.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "9316720",
+          "value": "9316720",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 8,
+          "raw_text": "9316720",
+          "value": "9316720",
+          "confidence": 68.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "9316720",
+          "value": "9316720",
+          "confidence": 68.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "9316720",
+          "value": "9316720",
+          "confidence": 76.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "9316720",
+          "value": "9316720",
+          "confidence": 92.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "9316720",
+          "value": "9316720",
+          "confidence": 92.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "نهج البرتقال. بنزرت",
+          "value": "نهج البرتقال. بنزرت",
+          "confidence": 62.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "تمع الستقال يت ا",
+          "value": "تمع الستقال يت ا",
+          "confidence": 20.692307692307693,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "نهج البرتقال, بنزرت",
+          "value": "نهج البرتقال, بنزرت",
+          "confidence": 66.05882352941177,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": ".نهج البرتقال. بنزرت",
+          "value": ".نهج البرتقال. بنزرت",
+          "confidence": 34.5,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "نهج البرتقال؛ بنزرت",
+          "value": "نهج البرتقال؛ بنزرت",
+          "confidence": 52.294117647058826,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "نهج البرتقال. بنزرت",
+          "value": "نهج البرتقال. بنزرت",
+          "confidence": 42.88235294117647,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "نهج البرتقال. بنزرت",
+          "value": "نهج البرتقال. بنزرت",
+          "confidence": 52.8235294117647,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "نهج البرتقال. بنزرت",
+          "value": "نهج البرتقال. بنزرت",
+          "confidence": 83.29411764705883,
+          "format_valid": true,
+          "selected": true,
+          "model": "ara"
+        }
+      ]
+    },
+    "ocr_calls": 22,
+    "early_stopped_fields": [
+      "company_name"
+    ],
+    "latency_seconds": 1.4416
+  },
+  "ar_d_stress": {
+    "schema_version": "1.1",
+    "source": {
+      "file": "ar_d_stress.jpg",
+      "language": "ara",
+      "width": 900,
+      "height": 600,
+      "sha256": "76fc982acb46d1d6bf2f387b1699f6387cb2631b99acf6b61f64ddc1e537ed8f"
+    },
+    "mode": "adaptive",
+    "extracted": {
+      "company_name": "مؤسسة البستان للنقل",
+      "tax_id": "9316720",
+      "address": "نهج البرتقال. بنزرت"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "company_name: OCR candidates disagree; manual review recommended",
+        "address: OCR candidates disagree; manual review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "مؤسسة البستان للنقل",
+          "confidence": 88.82352941176471,
+          "format_valid": true,
+          "candidate_count": 8
+        },
+        "tax_id": {
+          "value": "9316720",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 12
+        },
+        "address": {
+          "value": "نهج البرتقال. بنزرت",
+          "confidence": 81.23529411764706,
+          "format_valid": true,
+          "candidate_count": 8
+        }
+      }
+    },
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "مؤسسة البستان للنقم",
+          "value": "مؤسسة البستان للنقم",
+          "confidence": 83.76470588235294,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "مؤسسة البستان للتقك 0000",
+          "value": "مؤسسة البستان للتقك 0000",
+          "confidence": 71.76190476190476,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "مؤسسة البستان للنق|",
+          "value": "مؤسسة البستان للنق|",
+          "confidence": 87.05882352941177,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "مؤسسة البستان للنقل",
+          "value": "مؤسسة البستان للنقل",
+          "confidence": 74.6470588235294,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "مؤسسة البستان للنقا",
+          "value": "مؤسسة البستان للنقا",
+          "confidence": 78.3529411764706,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "مؤسسة البستان للنقل",
+          "value": "مؤسسة البستان للنقل",
+          "confidence": 73.76470588235294,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "مؤسسة البستان للنق|",
+          "value": "مؤسسة البستان للنق|",
+          "confidence": 83.05882352941177,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "مؤسسة البستان للنقل",
+          "value": "مؤسسة البستان للنقل",
+          "confidence": 88.82352941176471,
+          "format_valid": true,
+          "selected": true,
+          "model": "ara"
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "9316720",
+          "value": "9316720",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "eng"
+        },
+        {
+          "variant": "original",
+          "psm": 8,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "9316720",
+          "value": "9316720",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 8,
+          "raw_text": "9316720",
+          "value": "9316720",
+          "confidence": 54.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "9316720",
+          "value": "9316720",
+          "confidence": 54.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "9316720",
+          "value": "9316720",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 8,
+          "raw_text": "9316720",
+          "value": "9316720",
+          "confidence": 67.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "9316720",
+          "value": "9316720",
+          "confidence": 67.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "9316720",
+          "value": "9316720",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "9316720",
+          "value": "9316720",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "9316720",
+          "value": "9316720",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "نهج البرتقال: بنزرت",
+          "value": "نهج البرتقال: بنزرت",
+          "confidence": 43.470588235294116,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "ماستقا يتاي ا",
+          "value": "ماستقا يتاي ا",
+          "confidence": 22.90909090909091,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "نهج البرتقال. بنزرت",
+          "value": "نهج البرتقال. بنزرت",
+          "confidence": 81.23529411764706,
+          "format_valid": true,
+          "selected": true,
+          "model": "ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "نهج البرتقال. بنزرت_",
+          "value": "نهج البرتقال. بنزرت_",
+          "confidence": 59.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "نهج البرتقال. بنزرت",
+          "value": "نهج البرتقال. بنزرت",
+          "confidence": 68.70588235294117,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "نهج البرتقال. بنزرت ‏",
+          "value": "نهج البرتقال. بنزرت",
+          "confidence": 44.05263157894737,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "نهج البرتقال. بنزرت",
+          "value": "نهج البرتقال. بنزرت",
+          "confidence": 74.76470588235294,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "نهج البرتقال. بنزرت",
+          "value": "نهج البرتقال. بنزرت",
+          "confidence": 78.47058823529412,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        }
+      ]
+    },
+    "ocr_calls": 28,
+    "early_stopped_fields": [],
+    "latency_seconds": 1.7413
+  }
+}

@@ -1,0 +1,510 @@
+{
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "opencv": "4.13.0",
+    "pillow": "12.3.0",
+    "pytesseract": "0.3.13",
+    "tesseract": "5.5.3.20260724",
+    "languages": [
+      "afr",
+      "amh",
+      "ara",
+      "asm",
+      "aze",
+      "aze_cyrl",
+      "bel",
+      "ben",
+      "bod",
+      "bos",
+      "bre",
+      "bul",
+      "cat",
+      "ceb",
+      "ces",
+      "chi_sim",
+      "chi_sim_vert",
+      "chi_tra",
+      "chi_tra_vert",
+      "chr",
+      "cos",
+      "cym",
+      "dan",
+      "deu",
+      "deu_latf",
+      "div",
+      "dzo",
+      "ell",
+      "eng",
+      "enm",
+      "epo",
+      "equ",
+      "est",
+      "eus",
+      "fao",
+      "fas",
+      "fil",
+      "fin",
+      "fra",
+      "frm",
+      "fry",
+      "gla",
+      "gle",
+      "glg",
+      "grc",
+      "guj",
+      "hat",
+      "heb",
+      "hin",
+      "hrv",
+      "hun",
+      "hye",
+      "iku",
+      "ind",
+      "isl",
+      "ita",
+      "ita_old",
+      "jav",
+      "jpn",
+      "jpn_vert",
+      "kan",
+      "kat",
+      "kat_old",
+      "kaz",
+      "khm",
+      "kir",
+      "kmr",
+      "kor",
+      "lao",
+      "lat",
+      "lav",
+      "lit",
+      "ltz",
+      "mal",
+      "mar",
+      "mkd",
+      "mlt",
+      "mon",
+      "mri",
+      "msa",
+      "mya",
+      "nep",
+      "nld",
+      "nor",
+      "oci",
+      "ori",
+      "pan",
+      "pol",
+      "por",
+      "pus",
+      "que",
+      "ron",
+      "rus",
+      "san",
+      "sin",
+      "slk",
+      "slv",
+      "snd",
+      "spa",
+      "spa_old",
+      "sqi",
+      "srp",
+      "srp_latn",
+      "sun",
+      "swa",
+      "swe",
+      "syr",
+      "tam",
+      "tat",
+      "tel",
+      "tgk",
+      "tha",
+      "tir",
+      "ton",
+      "tur",
+      "uig",
+      "ukr",
+      "urd",
+      "uzb",
+      "uzb_cyrl",
+      "vie",
+      "yid",
+      "yor"
+    ],
+    "omp_thread_limit": "1"
+  },
+  "dataset": {
+    "development": true,
+    "images": 2,
+    "source": "data",
+    "sha256": {
+      "company_fr": "040cb441a190c2079ec8155e666b7d45c794e907b9d64f2816d87dc72563dc5f",
+      "company_ar": "0c581a058f9b75f74d25a0f8c22b9b369c4a6e4cb4edba5ea806d4d104963f28"
+    }
+  },
+  "modes": {
+    "optimized": {
+      "overall": {
+        "correct_fields": 5,
+        "total_fields": 6,
+        "accuracy_percent": 83.33,
+        "cer_percent": 1.15,
+        "character_errors": 1,
+        "reference_characters": 87,
+        "details": [
+          {
+            "document": "company_fr",
+            "field": "company_name",
+            "expected": "Nova Transit",
+            "extracted": "Nova Transit",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "company_fr",
+            "field": "tax_id",
+            "expected": "1234567",
+            "extracted": "1234567",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "company_fr",
+            "field": "address",
+            "expected": "12 rue des Oliviers, Tunis",
+            "extracted": "12 rue des Oliviers, Tunis",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "company_ar",
+            "field": "company_name",
+            "expected": "شركة الأفق للنقل",
+            "extracted": "شركة الأفق للنقل",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "company_ar",
+            "field": "tax_id",
+            "expected": "7654321",
+            "extracted": "7654321",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "company_ar",
+            "field": "address",
+            "expected": "شارع الياسمين، تونس",
+            "extracted": "شارع الياسمين» تونس",
+            "correct": false,
+            "character_errors": 1
+          }
+        ]
+      },
+      "by_language": {
+        "fra": {
+          "correct_fields": 3,
+          "total_fields": 3,
+          "accuracy_percent": 100.0,
+          "cer_percent": 0.0,
+          "character_errors": 0,
+          "reference_characters": 45
+        },
+        "ara": {
+          "correct_fields": 2,
+          "total_fields": 3,
+          "accuracy_percent": 66.67,
+          "cer_percent": 2.38,
+          "character_errors": 1,
+          "reference_characters": 42
+        }
+      },
+      "by_condition": {
+        "clean": {
+          "correct_fields": 5,
+          "total_fields": 6,
+          "accuracy_percent": 83.33,
+          "cer_percent": 1.15,
+          "character_errors": 1,
+          "reference_characters": 87
+        },
+        "stress": null
+      },
+      "by_field": {
+        "company_name": {
+          "correct_fields": 2,
+          "total_fields": 2,
+          "accuracy_percent": 100.0
+        },
+        "tax_id": {
+          "correct_fields": 2,
+          "total_fields": 2,
+          "accuracy_percent": 100.0
+        },
+        "address": {
+          "correct_fields": 1,
+          "total_fields": 2,
+          "accuracy_percent": 50.0
+        }
+      },
+      "latency_seconds": {
+        "mean": 10.8505,
+        "median": 10.8505,
+        "max": 13.8805
+      },
+      "review": {
+        "accepted_documents": 0,
+        "review_required_documents": 2,
+        "accepted_with_errors": 0,
+        "accepted_field_accuracy": null
+      },
+      "ocr_calls": {
+        "company_fr": null,
+        "company_ar": null
+      }
+    },
+    "single_pass": {
+      "overall": {
+        "correct_fields": 5,
+        "total_fields": 6,
+        "accuracy_percent": 83.33,
+        "cer_percent": 1.15,
+        "character_errors": 1,
+        "reference_characters": 87,
+        "details": [
+          {
+            "document": "company_fr",
+            "field": "company_name",
+            "expected": "Nova Transit",
+            "extracted": "Nova Transit",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "company_fr",
+            "field": "tax_id",
+            "expected": "1234567",
+            "extracted": "1234567",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "company_fr",
+            "field": "address",
+            "expected": "12 rue des Oliviers, Tunis",
+            "extracted": "12 rue des Oliviers, Tunis",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "company_ar",
+            "field": "company_name",
+            "expected": "شركة الأفق للنقل",
+            "extracted": "شركة الأفق للنقل",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "company_ar",
+            "field": "tax_id",
+            "expected": "7654321",
+            "extracted": "7654321",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "company_ar",
+            "field": "address",
+            "expected": "شارع الياسمين، تونس",
+            "extracted": "شارع الياسمين» تونس",
+            "correct": false,
+            "character_errors": 1
+          }
+        ]
+      },
+      "by_language": {
+        "fra": {
+          "correct_fields": 3,
+          "total_fields": 3,
+          "accuracy_percent": 100.0,
+          "cer_percent": 0.0,
+          "character_errors": 0,
+          "reference_characters": 45
+        },
+        "ara": {
+          "correct_fields": 2,
+          "total_fields": 3,
+          "accuracy_percent": 66.67,
+          "cer_percent": 2.38,
+          "character_errors": 1,
+          "reference_characters": 42
+        }
+      },
+      "by_condition": {
+        "clean": {
+          "correct_fields": 5,
+          "total_fields": 6,
+          "accuracy_percent": 83.33,
+          "cer_percent": 1.15,
+          "character_errors": 1,
+          "reference_characters": 87
+        },
+        "stress": null
+      },
+      "by_field": {
+        "company_name": {
+          "correct_fields": 2,
+          "total_fields": 2,
+          "accuracy_percent": 100.0
+        },
+        "tax_id": {
+          "correct_fields": 2,
+          "total_fields": 2,
+          "accuracy_percent": 100.0
+        },
+        "address": {
+          "correct_fields": 1,
+          "total_fields": 2,
+          "accuracy_percent": 50.0
+        }
+      },
+      "latency_seconds": {
+        "mean": 5.2643,
+        "median": 5.2643,
+        "max": 6.0073
+      },
+      "review": {
+        "accepted_documents": 0,
+        "review_required_documents": 2,
+        "accepted_with_errors": 0,
+        "accepted_field_accuracy": null
+      },
+      "ocr_calls": {
+        "company_fr": 28,
+        "company_ar": 28
+      }
+    },
+    "adaptive": {
+      "overall": {
+        "correct_fields": 5,
+        "total_fields": 6,
+        "accuracy_percent": 83.33,
+        "cer_percent": 1.15,
+        "character_errors": 1,
+        "reference_characters": 87,
+        "details": [
+          {
+            "document": "company_fr",
+            "field": "company_name",
+            "expected": "Nova Transit",
+            "extracted": "Nova Transit",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "company_fr",
+            "field": "tax_id",
+            "expected": "1234567",
+            "extracted": "1234567",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "company_fr",
+            "field": "address",
+            "expected": "12 rue des Oliviers, Tunis",
+            "extracted": "12 rue des Oliviers, Tunis",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "company_ar",
+            "field": "company_name",
+            "expected": "شركة الأفق للنقل",
+            "extracted": "شركة الأفق للنقل",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "company_ar",
+            "field": "tax_id",
+            "expected": "7654321",
+            "extracted": "7654321",
+            "correct": true,
+            "character_errors": 0
+          },
+          {
+            "document": "company_ar",
+            "field": "address",
+            "expected": "شارع الياسمين، تونس",
+            "extracted": "شارع الياسمين» تونس",
+            "correct": false,
+            "character_errors": 1
+          }
+        ]
+      },
+      "by_language": {
+        "fra": {
+          "correct_fields": 3,
+          "total_fields": 3,
+          "accuracy_percent": 100.0,
+          "cer_percent": 0.0,
+          "character_errors": 0,
+          "reference_characters": 45
+        },
+        "ara": {
+          "correct_fields": 2,
+          "total_fields": 3,
+          "accuracy_percent": 66.67,
+          "cer_percent": 2.38,
+          "character_errors": 1,
+          "reference_characters": 42
+        }
+      },
+      "by_condition": {
+        "clean": {
+          "correct_fields": 5,
+          "total_fields": 6,
+          "accuracy_percent": 83.33,
+          "cer_percent": 1.15,
+          "character_errors": 1,
+          "reference_characters": 87
+        },
+        "stress": null
+      },
+      "by_field": {
+        "company_name": {
+          "correct_fields": 2,
+          "total_fields": 2,
+          "accuracy_percent": 100.0
+        },
+        "tax_id": {
+          "correct_fields": 2,
+          "total_fields": 2,
+          "accuracy_percent": 100.0
+        },
+        "address": {
+          "correct_fields": 1,
+          "total_fields": 2,
+          "accuracy_percent": 50.0
+        }
+      },
+      "latency_seconds": {
+        "mean": 2.6128,
+        "median": 2.6128,
+        "max": 3.7099
+      },
+      "review": {
+        "accepted_documents": 0,
+        "review_required_documents": 2,
+        "accepted_with_errors": 0,
+        "accepted_field_accuracy": null
+      },
+      "ocr_calls": {
+        "company_fr": 6,
+        "company_ar": 22
+      }
+    }
+  }
+}

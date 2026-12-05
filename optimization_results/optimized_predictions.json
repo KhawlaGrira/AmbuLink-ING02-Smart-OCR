@@ -1,0 +1,2437 @@
+{
+  "fr_a_clean": {
+    "schema_version": "1.0",
+    "source": {
+      "file": "fr_a_clean.png",
+      "language": "fra",
+      "width": 1200,
+      "height": 800,
+      "sha256": "ce1ab4b91fb13cdafe8724f50566384669bb2e09d5c6972736dccb0e1cb0c53d"
+    },
+    "mode": "optimized",
+    "extracted": {
+      "company_name": "Atlas Fictif",
+      "tax_id": "4826190",
+      "address": "24 rue des Jasmins, Tunis"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "company_name: OCR candidates disagree; manual review recommended",
+        "address: OCR candidates disagree; manual review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "Atlas Fictif",
+          "confidence": 92.45454545454545,
+          "format_valid": true,
+          "candidate_count": 8
+        },
+        "tax_id": {
+          "value": "4826190",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 12
+        },
+        "address": {
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": 94.04761904761905,
+          "format_valid": true,
+          "candidate_count": 8
+        }
+      }
+    },
+    "latency_seconds": 10.2656,
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "Atlas Fictif",
+          "value": "Atlas Fictif",
+          "confidence": 86.54545454545455,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "L'Atlas Fit",
+          "value": "L'Atlas Fit",
+          "confidence": 24.6,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "Atlas Fictif",
+          "value": "Atlas Fictif",
+          "confidence": 92.45454545454545,
+          "format_valid": true,
+          "selected": true
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "Atlas Fictif",
+          "value": "Atlas Fictif",
+          "confidence": 79.36363636363636,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "Atlas Fictif",
+          "value": "Atlas Fictif",
+          "confidence": 86.54545454545455,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "Atlas Fictif",
+          "value": "Atlas Fictif",
+          "confidence": 79.27272727272727,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "Atlas Fictif",
+          "value": "Atlas Fictif",
+          "confidence": 91.9090909090909,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "Atlas Fictif",
+          "value": "Atlas Fictif",
+          "confidence": 92.45454545454545,
+          "format_valid": true,
+          "selected": false
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true
+        },
+        {
+          "variant": "original",
+          "psm": 8,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 18.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 18.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 8,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 66.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 66.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 8,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 54.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 54.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 70.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 70.0,
+          "format_valid": true,
+          "selected": false
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "24 rue des Jasmins, Tunis",
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": 93.28571428571429,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "24rue des Jasmins, Tunis",
+          "value": "24rue des Jasmins, Tunis",
+          "confidence": 53.80952380952381,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "24 rue des Jasmins, Tunis",
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": 93.28571428571429,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "24 rue des Jasmins, Tunis",
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": 91.66666666666667,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "24 rue des Jasmins, Tunis",
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": 93.14285714285714,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "24 rue des Jasmins, Tunis",
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": 92.04761904761905,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "24 rue des Jasmins, Tunis",
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": 92.9047619047619,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "24 rue des Jasmins, Tunis",
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": 94.04761904761905,
+          "format_valid": true,
+          "selected": true
+        }
+      ]
+    }
+  },
+  "fr_a_stress": {
+    "schema_version": "1.0",
+    "source": {
+      "file": "fr_a_stress.jpg",
+      "language": "fra",
+      "width": 900,
+      "height": 600,
+      "sha256": "a8c33454b4961723ab87c34ed9c689542846dea448f0c7d3e38ac4a6c4cbb14e"
+    },
+    "mode": "optimized",
+    "extracted": {
+      "company_name": "Atlas Fictif",
+      "tax_id": "4826190",
+      "address": "24 rue des Jasmins, Tunis"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "company_name: OCR candidates disagree; manual review recommended",
+        "address: OCR candidates disagree; manual review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "Atlas Fictif",
+          "confidence": 92.45454545454545,
+          "format_valid": true,
+          "candidate_count": 8
+        },
+        "tax_id": {
+          "value": "4826190",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 12
+        },
+        "address": {
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": 93.28571428571429,
+          "format_valid": true,
+          "candidate_count": 8
+        }
+      }
+    },
+    "latency_seconds": 10.4656,
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "Atlas Fictif",
+          "value": "Atlas Fictif",
+          "confidence": 92.45454545454545,
+          "format_valid": true,
+          "selected": true
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "L'Atlas Fi",
+          "value": "L'Atlas Fi",
+          "confidence": 38.44444444444444,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "Atlas Fictif",
+          "value": "Atlas Fictif",
+          "confidence": 92.45454545454545,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "Atlas Fictif",
+          "value": "Atlas Fictif",
+          "confidence": 88.9090909090909,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "Atlas Fictif",
+          "value": "Atlas Fictif",
+          "confidence": 92.45454545454545,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "Atlas Fictif",
+          "value": "Atlas Fictif",
+          "confidence": 90.45454545454545,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "Atlas Fictif",
+          "value": "Atlas Fictif",
+          "confidence": 92.45454545454545,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "Atlas Fictif",
+          "value": "Atlas Fictif",
+          "confidence": 92.45454545454545,
+          "format_valid": true,
+          "selected": false
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true
+        },
+        {
+          "variant": "original",
+          "psm": 8,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 12.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 12.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 8,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 12.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 12.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 8,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 21.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 21.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "24 rue des Jasmins, Tunis",
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": 92.76190476190476,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "COTE RTE L__—",
+          "value": "COTE RTE L__—",
+          "confidence": 12.090909090909092,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "24 rue des Jasmins, Tunis",
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": 93.28571428571429,
+          "format_valid": true,
+          "selected": true
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "24 rue des Jasmins, Tunis",
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": 92.38095238095238,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "24 rue des Jasmins, Tunis",
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": 93.28571428571429,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "24 rue des Jasmins, Tunis",
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": 90.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "24 rue des Jasmins, Tunis",
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": 92.14285714285714,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "24 rue des Jasmins, Tunis",
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": 92.9047619047619,
+          "format_valid": true,
+          "selected": false
+        }
+      ]
+    }
+  },
+  "fr_b_clean": {
+    "schema_version": "1.0",
+    "source": {
+      "file": "fr_b_clean.png",
+      "language": "fra",
+      "width": 1200,
+      "height": 800,
+      "sha256": "b431bb63c9e8a6399f2fa34a359efda43e793ae9dae0fa61fbf32a5f72cecbfd"
+    },
+    "mode": "optimized",
+    "extracted": {
+      "company_name": "Orion Mobilite",
+      "tax_id": "0918374",
+      "address": "8 avenue des Pins, Ariana"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "address: OCR candidates disagree; manual review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "Orion Mobilite",
+          "confidence": 95.38461538461539,
+          "format_valid": true,
+          "candidate_count": 8
+        },
+        "tax_id": {
+          "value": "0918374",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 12
+        },
+        "address": {
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": 94.0952380952381,
+          "format_valid": true,
+          "candidate_count": 8
+        }
+      }
+    },
+    "latency_seconds": 13.1601,
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 95.38461538461539,
+          "format_valid": true,
+          "selected": true
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 36.38461538461539,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 95.38461538461539,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 84.84615384615384,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 95.38461538461539,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 79.84615384615384,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true
+        },
+        {
+          "variant": "original",
+          "psm": 8,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 20.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 20.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 8,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 60.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 60.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 8,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 55.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 55.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 89.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "8 avenue des Pins, Ariana",
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": 92.57142857142857,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "8 avenue des Pins, Atlana",
+          "value": "8 avenue des Pins, Atlana",
+          "confidence": 66.85714285714286,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "8 avenue des Pins, Ariana",
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": 92.76190476190476,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "8 avenue des Pins, Ariana",
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": 92.14285714285714,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "8 avenue des Pins, Ariana",
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": 92.57142857142857,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "8 avenue des Pins, Ariana",
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": 92.61904761904762,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "8 avenue des Pins, Ariana",
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": 92.47619047619048,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "8 avenue des Pins, Ariana",
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": 94.0952380952381,
+          "format_valid": true,
+          "selected": true
+        }
+      ]
+    }
+  },
+  "fr_b_stress": {
+    "schema_version": "1.0",
+    "source": {
+      "file": "fr_b_stress.jpg",
+      "language": "fra",
+      "width": 900,
+      "height": 600,
+      "sha256": "e68090ff058e1afc2f27e16e5fe9bb2fbac22c091869884b31a57567ba5b902c"
+    },
+    "mode": "optimized",
+    "extracted": {
+      "company_name": "Orion Mobilite",
+      "tax_id": "0918374",
+      "address": "8 avenue des Pins, Ariana"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "company_name: OCR candidates disagree; manual review recommended",
+        "address: OCR candidates disagree; manual review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "Orion Mobilite",
+          "confidence": 95.61538461538461,
+          "format_valid": true,
+          "candidate_count": 8
+        },
+        "tax_id": {
+          "value": "0918374",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 12
+        },
+        "address": {
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": 93.71428571428571,
+          "format_valid": true,
+          "candidate_count": 8
+        }
+      }
+    },
+    "latency_seconds": 11.5772,
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 37.38461538461539,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "‘Orion Mobilite",
+          "value": "‘Orion Mobilite",
+          "confidence": 78.42857142857143,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 95.61538461538461,
+          "format_valid": true,
+          "selected": true
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 78.07692307692308,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 95.61538461538461,
+          "format_valid": true,
+          "selected": false
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true
+        },
+        {
+          "variant": "original",
+          "psm": 8,
+          "raw_text": "60918374",
+          "value": "60918374",
+          "confidence": 20.0,
+          "format_valid": false,
+          "selected": false
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "60918374",
+          "value": "60918374",
+          "confidence": 20.0,
+          "format_valid": false,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 8,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 76.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 76.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 8,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 72.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 72.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "8 avenue des Pins, Ariana",
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": 93.71428571428571,
+          "format_valid": true,
+          "selected": true
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "CNET SR, —",
+          "value": "CNET SR, —",
+          "confidence": 8.75,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "8 avenue des Pins, Ariana",
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": 93.28571428571429,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "8 avenue des Pins, Ariana",
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": 92.28571428571429,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "8 avenue des Pins, Ariana",
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": 93.38095238095238,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "8 avenue des Pins, Ariana",
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": 91.9047619047619,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "8 avenue des Pins, Ariana",
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": 93.57142857142857,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "8 avenue des Pins, Ariana",
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": 93.52380952380952,
+          "format_valid": true,
+          "selected": false
+        }
+      ]
+    }
+  },
+  "ar_a_clean": {
+    "schema_version": "1.0",
+    "source": {
+      "file": "ar_a_clean.png",
+      "language": "ara",
+      "width": 1200,
+      "height": 800,
+      "sha256": "44fc3a8a604c474ce4211703fb27f132d769a4de11bcdea9cd6a3e8826aa9c8f"
+    },
+    "mode": "optimized",
+    "extracted": {
+      "company_name": "شركة النور للنقل",
+      "tax_id": "3849207",
+      "address": "شارع الورد» أريانة."
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "company_name: OCR candidates disagree; manual review recommended",
+        "tax_id: OCR candidates disagree; manual review recommended",
+        "address: low or unavailable OCR confidence",
+        "address: OCR candidates disagree; manual review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "شركة النور للنقل",
+          "confidence": 92.0,
+          "format_valid": true,
+          "candidate_count": 8
+        },
+        "tax_id": {
+          "value": "3849207",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 12
+        },
+        "address": {
+          "value": "شارع الورد» أريانة.",
+          "confidence": 65.70588235294117,
+          "format_valid": true,
+          "candidate_count": 8
+        }
+      }
+    },
+    "latency_seconds": 6.9081,
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "شركة النور للنقل",
+          "value": "شركة النور للنقل",
+          "confidence": 90.21428571428571,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "شكة لش ل ا",
+          "value": "شكة لش ل ا",
+          "confidence": 28.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "شركة النور للنقل",
+          "value": "شركة النور للنقل",
+          "confidence": 89.5,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "شركة النور للنقل.",
+          "value": "شركة النور للنقل.",
+          "confidence": 70.53333333333333,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "شركة النور للنقل",
+          "value": "شركة النور للنقل",
+          "confidence": 88.42857142857143,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "شركة النور للنقل.",
+          "value": "شركة النور للنقل.",
+          "confidence": 67.86666666666666,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "شركة النور للنقل",
+          "value": "شركة النور للنقل",
+          "confidence": 92.0,
+          "format_valid": true,
+          "selected": true
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "شركة النور للنقل",
+          "value": "شركة النور للنقل",
+          "confidence": 82.28571428571429,
+          "format_valid": true,
+          "selected": false
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true
+        },
+        {
+          "variant": "original",
+          "psm": 8,
+          "raw_text": "8849207",
+          "value": "8849207",
+          "confidence": 0.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "8849207",
+          "value": "8849207",
+          "confidence": 0.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 8,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 56.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 56.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 8,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 48.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 48.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 65.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "شاع السأليطة ا",
+          "value": "شاع السأليطة ا",
+          "confidence": 8.5,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "شارع الورد» أريانة.",
+          "value": "شارع الورد» أريانة.",
+          "confidence": 65.70588235294117,
+          "format_valid": true,
+          "selected": true
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "شارع الورد» أريانة.",
+          "value": "شارع الورد» أريانة.",
+          "confidence": 65.41176470588235,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "شارع الوردء أريانة",
+          "value": "شارع الوردء أريانة",
+          "confidence": 64.125,
+          "format_valid": true,
+          "selected": false
+        }
+      ]
+    }
+  },
+  "ar_a_stress": {
+    "schema_version": "1.0",
+    "source": {
+      "file": "ar_a_stress.jpg",
+      "language": "ara",
+      "width": 900,
+      "height": 600,
+      "sha256": "e719581b51281dd6d667e945e00741a641c064351893670b4b97cd16ff6470f3"
+    },
+    "mode": "optimized",
+    "extracted": {
+      "company_name": "شركة النور للنقل",
+      "tax_id": "3849207",
+      "address": "شارع الوردء أريانة"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "company_name: OCR candidates disagree; manual review recommended",
+        "tax_id: OCR candidates disagree; manual review recommended",
+        "address: OCR candidates disagree; manual review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "شركة النور للنقل",
+          "confidence": 91.71428571428571,
+          "format_valid": true,
+          "candidate_count": 8
+        },
+        "tax_id": {
+          "value": "3849207",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 12
+        },
+        "address": {
+          "value": "شارع الوردء أريانة",
+          "confidence": 89.25,
+          "format_valid": true,
+          "candidate_count": 8
+        }
+      }
+    },
+    "latency_seconds": 7.2302,
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "شركة النور للنقل",
+          "value": "شركة النور للنقل",
+          "confidence": 91.07142857142857,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "شركة لشم ا",
+          "value": "شركة لشم ا",
+          "confidence": 24.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "شركة النور للنقل",
+          "value": "شركة النور للنقل",
+          "confidence": 91.71428571428571,
+          "format_valid": true,
+          "selected": true
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "شركة النور للنقل.",
+          "value": "شركة النور للنقل.",
+          "confidence": 73.26666666666667,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "شركة النور للنقل",
+          "value": "شركة النور للنقل",
+          "confidence": 91.71428571428571,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "شركة النور للنقل.",
+          "value": "شركة النور للنقل.",
+          "confidence": 65.73333333333333,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "شركة النور للنقل",
+          "value": "شركة النور للنقل",
+          "confidence": 90.71428571428571,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "شركة النور للنقل.",
+          "value": "شركة النور للنقل.",
+          "confidence": 76.2,
+          "format_valid": true,
+          "selected": false
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true
+        },
+        {
+          "variant": "original",
+          "psm": 8,
+          "raw_text": "8849207",
+          "value": "8849207",
+          "confidence": 0.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "8849207",
+          "value": "8849207",
+          "confidence": 0.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 8,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 53.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 53.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 8,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 58.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 58.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 84.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "شارع الوردء أريانة",
+          "value": "شارع الوردء أريانة",
+          "confidence": 86.375,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "اش ورين 7000000000",
+          "value": "اش ورين 7000000000",
+          "confidence": 40.75,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "شارع الورد. أريانة",
+          "value": "شارع الورد. أريانة",
+          "confidence": 70.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "شارع الوردء أريانة.",
+          "value": "شارع الوردء أريانة.",
+          "confidence": 62.05882352941177,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "شارع الوردء أريانة",
+          "value": "شارع الوردء أريانة",
+          "confidence": 86.375,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "شارع الوردء أريانة.",
+          "value": "شارع الوردء أريانة.",
+          "confidence": 68.23529411764706,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "شارع الوردء أريانة",
+          "value": "شارع الوردء أريانة",
+          "confidence": 86.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "شارع الوردء أريانة",
+          "value": "شارع الوردء أريانة",
+          "confidence": 89.25,
+          "format_valid": true,
+          "selected": true
+        }
+      ]
+    }
+  },
+  "ar_b_clean": {
+    "schema_version": "1.0",
+    "source": {
+      "file": "ar_b_clean.png",
+      "language": "ara",
+      "width": 1200,
+      "height": 800,
+      "sha256": "de43acbd1a0f5bc51d9415fb85642ae27a3f9f164c9c57b06bd800071647d86e"
+    },
+    "mode": "optimized",
+    "extracted": {
+      "company_name": "مؤسسة النجمة للخدمات",
+      "tax_id": "0527618",
+      "address": "نهج الزيتون» تونس"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "company_name: OCR candidates disagree; manual review recommended",
+        "tax_id: OCR candidates disagree; manual review recommended",
+        "address: OCR candidates disagree; manual review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "مؤسسة النجمة للخدمات",
+          "confidence": 80.22222222222223,
+          "format_valid": true,
+          "candidate_count": 8
+        },
+        "tax_id": {
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 12
+        },
+        "address": {
+          "value": "نهج الزيتون» تونس",
+          "confidence": 91.73333333333333,
+          "format_valid": true,
+          "candidate_count": 8
+        }
+      }
+    },
+    "latency_seconds": 7.2099,
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "سسةالئصة لخم 0",
+          "value": "سسةالئصة لخم 0",
+          "confidence": 7.166666666666667,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "مؤسسة النجمة للخدمات.",
+          "value": "مؤسسة النجمة للخدمات.",
+          "confidence": 59.473684210526315,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "مؤسسة النجمة للخدمات ‏",
+          "value": "مؤسسة النجمة للخدمات",
+          "confidence": 51.15,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "مؤسسة النجمة للخدمات",
+          "value": "مؤسسة النجمة للخدمات",
+          "confidence": 80.22222222222223,
+          "format_valid": true,
+          "selected": true
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true
+        },
+        {
+          "variant": "original",
+          "psm": 8,
+          "raw_text": "0527818",
+          "value": "0527818",
+          "confidence": 48.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "0527818",
+          "value": "0527818",
+          "confidence": 48.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 8,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 79.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 79.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 8,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 79.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 79.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 86.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "نهج الزيتون» تونس",
+          "value": "نهج الزيتون» تونس",
+          "confidence": 91.73333333333333,
+          "format_valid": true,
+          "selected": true
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "اع لاهن شف اا",
+          "value": "اع لاهن شف اا",
+          "confidence": 42.2,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "نهج الزيتون» تونس",
+          "value": "نهج الزيتون» تونس",
+          "confidence": 88.46666666666667,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "انهج الزيتون» تونس.",
+          "value": "انهج الزيتون» تونس.",
+          "confidence": 77.82352941176471,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "نهج الزيتون» تونس",
+          "value": "نهج الزيتون» تونس",
+          "confidence": 91.73333333333333,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "انهج الزيتون» تونس.",
+          "value": "انهج الزيتون» تونس.",
+          "confidence": 79.41176470588235,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "نهج الزيتون» تونس",
+          "value": "نهج الزيتون» تونس",
+          "confidence": 89.33333333333333,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "نهج الزيتون» تونس",
+          "value": "نهج الزيتون» تونس",
+          "confidence": 90.2,
+          "format_valid": true,
+          "selected": false
+        }
+      ]
+    }
+  },
+  "ar_b_stress": {
+    "schema_version": "1.0",
+    "source": {
+      "file": "ar_b_stress.jpg",
+      "language": "ara",
+      "width": 900,
+      "height": 600,
+      "sha256": "bc7822e51cc1f91e1a03cbefa96f92972df9dffaabc65d1cde84e7022b3fae0d"
+    },
+    "mode": "optimized",
+    "extracted": {
+      "company_name": "مؤسسة النجمة للخدمات",
+      "tax_id": "0527618",
+      "address": "نهج الزيتون» تونس"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "company_name: OCR candidates disagree; manual review recommended",
+        "address: OCR candidates disagree; manual review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "مؤسسة النجمة للخدمات",
+          "confidence": 91.61111111111111,
+          "format_valid": true,
+          "candidate_count": 8
+        },
+        "tax_id": {
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 12
+        },
+        "address": {
+          "value": "نهج الزيتون» تونس",
+          "confidence": 91.46666666666667,
+          "format_valid": true,
+          "candidate_count": 8
+        }
+      }
+    },
+    "latency_seconds": 7.1977,
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "عنس ةاخاصة فم ا",
+          "value": "عنس ةاخاصة فم ا",
+          "confidence": 22.5,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "مؤسسة النجمة للخدمات",
+          "value": "مؤسسة النجمة للخدمات",
+          "confidence": 51.22222222222222,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "مؤسسة النجمة للخدمات.",
+          "value": "مؤسسة النجمة للخدمات.",
+          "confidence": 54.21052631578947,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "مؤسسة النجمة للخدمات",
+          "value": "مؤسسة النجمة للخدمات",
+          "confidence": 91.61111111111111,
+          "format_valid": true,
+          "selected": true
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true
+        },
+        {
+          "variant": "original",
+          "psm": 8,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 49.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 49.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 8,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 81.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 81.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 8,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 75.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 75.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "نهج الزيتون» تونس",
+          "value": "نهج الزيتون» تونس",
+          "confidence": 91.46666666666667,
+          "format_valid": true,
+          "selected": true
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "ضع لاهن شف ا",
+          "value": "ضع لاهن شف ا",
+          "confidence": 39.0,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "نهج الزيتون» تونس",
+          "value": "نهج الزيتون» تونس",
+          "confidence": 89.06666666666666,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "انهج الزيتون» تونس.",
+          "value": "انهج الزيتون» تونس.",
+          "confidence": 53.11764705882353,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "نهج الزيتون» تونس",
+          "value": "نهج الزيتون» تونس",
+          "confidence": 91.46666666666667,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "نهج الزيتون» تونس.",
+          "value": "نهج الزيتون» تونس.",
+          "confidence": 69.5625,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "نهج الزيتون» تونس",
+          "value": "نهج الزيتون» تونس",
+          "confidence": 90.93333333333334,
+          "format_valid": true,
+          "selected": false
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "نهج الزيتون» تونس",
+          "value": "نهج الزيتون» تونس",
+          "confidence": 90.8,
+          "format_valid": true,
+          "selected": false
+        }
+      ]
+    }
+  }
+}

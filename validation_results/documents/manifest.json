@@ -1,0 +1,50 @@
+{
+  "fr_a_clean": {
+    "file": "fr_a_clean.png",
+    "language": "fra",
+    "condition": "clean",
+    "base_document": "fr_a"
+  },
+  "fr_a_stress": {
+    "file": "fr_a_stress.jpg",
+    "language": "fra",
+    "condition": "stress",
+    "base_document": "fr_a"
+  },
+  "fr_b_clean": {
+    "file": "fr_b_clean.png",
+    "language": "fra",
+    "condition": "clean",
+    "base_document": "fr_b"
+  },
+  "fr_b_stress": {
+    "file": "fr_b_stress.jpg",
+    "language": "fra",
+    "condition": "stress",
+    "base_document": "fr_b"
+  },
+  "ar_a_clean": {
+    "file": "ar_a_clean.png",
+    "language": "ara",
+    "condition": "clean",
+    "base_document": "ar_a"
+  },
+  "ar_a_stress": {
+    "file": "ar_a_stress.jpg",
+    "language": "ara",
+    "condition": "stress",
+    "base_document": "ar_a"
+  },
+  "ar_b_clean": {
+    "file": "ar_b_clean.png",
+    "language": "ara",
+    "condition": "clean",
+    "base_document": "ar_b"
+  },
+  "ar_b_stress": {
+    "file": "ar_b_stress.jpg",
+    "language": "ara",
+    "condition": "stress",
+    "base_document": "ar_b"
+  }
+}

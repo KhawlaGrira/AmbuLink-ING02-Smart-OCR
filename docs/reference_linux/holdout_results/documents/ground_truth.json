@@ -1,0 +1,42 @@
+{
+  "fr_c_clean": {
+    "company_name": "Fiction Verger",
+    "tax_id": "0713842",
+    "address": "16 rue des Fleurs, Sfax"
+  },
+  "fr_c_stress": {
+    "company_name": "Fiction Verger",
+    "tax_id": "0713842",
+    "address": "16 rue des Fleurs, Sfax"
+  },
+  "fr_d_clean": {
+    "company_name": "Transit Imaginaire",
+    "tax_id": "6290418",
+    "address": "5 avenue du Lac, Tunis"
+  },
+  "fr_d_stress": {
+    "company_name": "Transit Imaginaire",
+    "tax_id": "6290418",
+    "address": "5 avenue du Lac, Tunis"
+  },
+  "ar_c_clean": {
+    "company_name": "شركة السحاب للخدمات",
+    "tax_id": "0861935",
+    "address": "شارع النخيل، صفاقس"
+  },
+  "ar_c_stress": {
+    "company_name": "شركة السحاب للخدمات",
+    "tax_id": "0861935",
+    "address": "شارع النخيل، صفاقس"
+  },
+  "ar_d_clean": {
+    "company_name": "مؤسسة البستان للنقل",
+    "tax_id": "9316720",
+    "address": "نهج البرتقال، بنزرت"
+  },
+  "ar_d_stress": {
+    "company_name": "مؤسسة البستان للنقل",
+    "tax_id": "9316720",
+    "address": "نهج البرتقال، بنزرت"
+  }
+}

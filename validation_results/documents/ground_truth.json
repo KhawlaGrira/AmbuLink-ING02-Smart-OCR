@@ -1,0 +1,42 @@
+{
+  "fr_a_clean": {
+    "company_name": "Atlas Fictif",
+    "tax_id": "4826190",
+    "address": "24 rue des Jasmins, Tunis"
+  },
+  "fr_a_stress": {
+    "company_name": "Atlas Fictif",
+    "tax_id": "4826190",
+    "address": "24 rue des Jasmins, Tunis"
+  },
+  "fr_b_clean": {
+    "company_name": "Orion Mobilite",
+    "tax_id": "0918374",
+    "address": "8 avenue des Pins, Ariana"
+  },
+  "fr_b_stress": {
+    "company_name": "Orion Mobilite",
+    "tax_id": "0918374",
+    "address": "8 avenue des Pins, Ariana"
+  },
+  "ar_a_clean": {
+    "company_name": "شركة النور للنقل",
+    "tax_id": "3849207",
+    "address": "شارع الورد، أريانة"
+  },
+  "ar_a_stress": {
+    "company_name": "شركة النور للنقل",
+    "tax_id": "3849207",
+    "address": "شارع الورد، أريانة"
+  },
+  "ar_b_clean": {
+    "company_name": "مؤسسة النجمة للخدمات",
+    "tax_id": "0527618",
+    "address": "نهج الزيتون، تونس"
+  },
+  "ar_b_stress": {
+    "company_name": "مؤسسة النجمة للخدمات",
+    "tax_id": "0527618",
+    "address": "نهج الزيتون، تونس"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "company_fr": {
+    "company_name": "Nova Transit",
+    "tax_id": "1234567",
+    "address": "12 rue des Oliviers, Tunis"
+  },
+  "company_ar": {
+    "company_name": "شركة الأفق للنقل",
+    "tax_id": "7654321",
+    "address": "شارع الياسمين، تونس"
+  }
+}

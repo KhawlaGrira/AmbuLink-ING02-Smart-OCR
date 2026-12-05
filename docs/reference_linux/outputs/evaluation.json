@@ -1,0 +1,176 @@
+{
+  "baseline": {
+    "correct_fields": 5,
+    "total_fields": 6,
+    "accuracy_percent": 83.33,
+    "cer_percent": 10.34,
+    "character_errors": 9,
+    "reference_characters": 87,
+    "details": [
+      {
+        "document": "company_fr",
+        "field": "company_name",
+        "expected": "Nova Transit",
+        "extracted": "Nova Transit",
+        "correct": true,
+        "character_errors": 0
+      },
+      {
+        "document": "company_fr",
+        "field": "tax_id",
+        "expected": "1234567",
+        "extracted": "1234567",
+        "correct": true,
+        "character_errors": 0
+      },
+      {
+        "document": "company_fr",
+        "field": "address",
+        "expected": "12 rue des Oliviers, Tunis",
+        "extracted": "12 rue des Oliviers, Tunis",
+        "correct": true,
+        "character_errors": 0
+      },
+      {
+        "document": "company_ar",
+        "field": "company_name",
+        "expected": "شركة الأفق للنقل",
+        "extracted": "شركة الأفق للنقل",
+        "correct": true,
+        "character_errors": 0
+      },
+      {
+        "document": "company_ar",
+        "field": "tax_id",
+        "expected": "7654321",
+        "extracted": "7654321",
+        "correct": true,
+        "character_errors": 0
+      },
+      {
+        "document": "company_ar",
+        "field": "address",
+        "expected": "شارع الياسمين، تونس",
+        "extracted": "شان الباسمين\" ولص 0",
+        "correct": false,
+        "character_errors": 9
+      }
+    ]
+  },
+  "processed": {
+    "correct_fields": 6,
+    "total_fields": 6,
+    "accuracy_percent": 100.0,
+    "cer_percent": 0.0,
+    "character_errors": 0,
+    "reference_characters": 87,
+    "details": [
+      {
+        "document": "company_fr",
+        "field": "company_name",
+        "expected": "Nova Transit",
+        "extracted": "Nova Transit",
+        "correct": true,
+        "character_errors": 0
+      },
+      {
+        "document": "company_fr",
+        "field": "tax_id",
+        "expected": "1234567",
+        "extracted": "1234567",
+        "correct": true,
+        "character_errors": 0
+      },
+      {
+        "document": "company_fr",
+        "field": "address",
+        "expected": "12 rue des Oliviers, Tunis",
+        "extracted": "12 rue des Oliviers, Tunis",
+        "correct": true,
+        "character_errors": 0
+      },
+      {
+        "document": "company_ar",
+        "field": "company_name",
+        "expected": "شركة الأفق للنقل",
+        "extracted": "شركة الأفق للنقل",
+        "correct": true,
+        "character_errors": 0
+      },
+      {
+        "document": "company_ar",
+        "field": "tax_id",
+        "expected": "7654321",
+        "extracted": "7654321",
+        "correct": true,
+        "character_errors": 0
+      },
+      {
+        "document": "company_ar",
+        "field": "address",
+        "expected": "شارع الياسمين، تونس",
+        "extracted": "شارع الياسمين, تونس",
+        "correct": true,
+        "character_errors": 0
+      }
+    ]
+  },
+  "optimized": {
+    "correct_fields": 6,
+    "total_fields": 6,
+    "accuracy_percent": 100.0,
+    "cer_percent": 0.0,
+    "character_errors": 0,
+    "reference_characters": 87,
+    "details": [
+      {
+        "document": "company_fr",
+        "field": "company_name",
+        "expected": "Nova Transit",
+        "extracted": "Nova Transit",
+        "correct": true,
+        "character_errors": 0
+      },
+      {
+        "document": "company_fr",
+        "field": "tax_id",
+        "expected": "1234567",
+        "extracted": "1234567",
+        "correct": true,
+        "character_errors": 0
+      },
+      {
+        "document": "company_fr",
+        "field": "address",
+        "expected": "12 rue des Oliviers, Tunis",
+        "extracted": "12 rue des Oliviers, Tunis",
+        "correct": true,
+        "character_errors": 0
+      },
+      {
+        "document": "company_ar",
+        "field": "company_name",
+        "expected": "شركة الأفق للنقل",
+        "extracted": "شركة الأفق للنقل",
+        "correct": true,
+        "character_errors": 0
+      },
+      {
+        "document": "company_ar",
+        "field": "tax_id",
+        "expected": "7654321",
+        "extracted": "7654321",
+        "correct": true,
+        "character_errors": 0
+      },
+      {
+        "document": "company_ar",
+        "field": "address",
+        "expected": "شارع الياسمين، تونس",
+        "extracted": "شارع الياسمين, تونس",
+        "correct": true,
+        "character_errors": 0
+      }
+    ]
+  }
+}

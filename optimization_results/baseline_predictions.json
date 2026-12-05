@@ -1,0 +1,518 @@
+{
+  "fr_a_clean": {
+    "schema_version": "1.0",
+    "source": {
+      "file": "fr_a_clean.png",
+      "language": "fra",
+      "width": 1200,
+      "height": 800,
+      "sha256": "ce1ab4b91fb13cdafe8724f50566384669bb2e09d5c6972736dccb0e1cb0c53d"
+    },
+    "mode": "baseline",
+    "extracted": {
+      "company_name": "Atlas Fictif",
+      "tax_id": "4826190",
+      "address": "24 rue des Jasmins, Tunis"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "Confidence and consensus not evaluated in this mode"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "Atlas Fictif",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 1
+        },
+        "tax_id": {
+          "value": "4826190",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 1
+        },
+        "address": {
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 1
+        }
+      }
+    },
+    "latency_seconds": 1.1944,
+    "attempts": {
+      "company_name": [
+        {
+          "psm": 7,
+          "raw_text": "Atlas Fictif"
+        }
+      ],
+      "tax_id": [
+        {
+          "psm": 7,
+          "raw_text": "4826190"
+        }
+      ],
+      "address": [
+        {
+          "psm": 7,
+          "raw_text": "24 rue des Jasmins, Tunis"
+        }
+      ]
+    }
+  },
+  "fr_a_stress": {
+    "schema_version": "1.0",
+    "source": {
+      "file": "fr_a_stress.jpg",
+      "language": "fra",
+      "width": 900,
+      "height": 600,
+      "sha256": "a8c33454b4961723ab87c34ed9c689542846dea448f0c7d3e38ac4a6c4cbb14e"
+    },
+    "mode": "baseline",
+    "extracted": {
+      "company_name": "Atlas Fictif",
+      "tax_id": "4826190",
+      "address": "24 rue des Jasmins, Tunis"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "Confidence and consensus not evaluated in this mode"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "Atlas Fictif",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 1
+        },
+        "tax_id": {
+          "value": "4826190",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 1
+        },
+        "address": {
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 1
+        }
+      }
+    },
+    "latency_seconds": 0.9158,
+    "attempts": {
+      "company_name": [
+        {
+          "psm": 7,
+          "raw_text": "Atlas Fictif"
+        }
+      ],
+      "tax_id": [
+        {
+          "psm": 7,
+          "raw_text": "4826190"
+        }
+      ],
+      "address": [
+        {
+          "psm": 7,
+          "raw_text": "24 rue des Jasmins, Tunis"
+        }
+      ]
+    }
+  },
+  "fr_b_clean": {
+    "schema_version": "1.0",
+    "source": {
+      "file": "fr_b_clean.png",
+      "language": "fra",
+      "width": 1200,
+      "height": 800,
+      "sha256": "b431bb63c9e8a6399f2fa34a359efda43e793ae9dae0fa61fbf32a5f72cecbfd"
+    },
+    "mode": "baseline",
+    "extracted": {
+      "company_name": "Orion Mobilite",
+      "tax_id": "0918374",
+      "address": "8 avenue des Pins, Ariana"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "Confidence and consensus not evaluated in this mode"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "Orion Mobilite",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 1
+        },
+        "tax_id": {
+          "value": "0918374",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 1
+        },
+        "address": {
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 1
+        }
+      }
+    },
+    "latency_seconds": 0.945,
+    "attempts": {
+      "company_name": [
+        {
+          "psm": 7,
+          "raw_text": "Orion Mobilite"
+        }
+      ],
+      "tax_id": [
+        {
+          "psm": 7,
+          "raw_text": "0918374"
+        }
+      ],
+      "address": [
+        {
+          "psm": 7,
+          "raw_text": "8 avenue des Pins, Ariana"
+        }
+      ]
+    }
+  },
+  "fr_b_stress": {
+    "schema_version": "1.0",
+    "source": {
+      "file": "fr_b_stress.jpg",
+      "language": "fra",
+      "width": 900,
+      "height": 600,
+      "sha256": "e68090ff058e1afc2f27e16e5fe9bb2fbac22c091869884b31a57567ba5b902c"
+    },
+    "mode": "baseline",
+    "extracted": {
+      "company_name": "Orion Mobilite",
+      "tax_id": "0918374",
+      "address": "8 avenue des Pins, Ariana"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "Confidence and consensus not evaluated in this mode"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "Orion Mobilite",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 1
+        },
+        "tax_id": {
+          "value": "0918374",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 1
+        },
+        "address": {
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 1
+        }
+      }
+    },
+    "latency_seconds": 0.6449,
+    "attempts": {
+      "company_name": [
+        {
+          "psm": 7,
+          "raw_text": "Orion Mobilite"
+        }
+      ],
+      "tax_id": [
+        {
+          "psm": 7,
+          "raw_text": "0918374"
+        }
+      ],
+      "address": [
+        {
+          "psm": 7,
+          "raw_text": "8 avenue des Pins, Ariana"
+        }
+      ]
+    }
+  },
+  "ar_a_clean": {
+    "schema_version": "1.0",
+    "source": {
+      "file": "ar_a_clean.png",
+      "language": "ara",
+      "width": 1200,
+      "height": 800,
+      "sha256": "44fc3a8a604c474ce4211703fb27f132d769a4de11bcdea9cd6a3e8826aa9c8f"
+    },
+    "mode": "baseline",
+    "extracted": {
+      "company_name": "شركة النور للنقل",
+      "tax_id": "3849207",
+      "address": "شاع السأليطة ا"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "Confidence and consensus not evaluated in this mode"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "شركة النور للنقل",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 1
+        },
+        "tax_id": {
+          "value": "3849207",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 1
+        },
+        "address": {
+          "value": "شاع السأليطة ا",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 2
+        }
+      }
+    },
+    "latency_seconds": 0.4771,
+    "attempts": {
+      "company_name": [
+        {
+          "psm": 7,
+          "raw_text": "شركة النور للنقل"
+        }
+      ],
+      "tax_id": [
+        {
+          "psm": 7,
+          "raw_text": "3849207"
+        }
+      ],
+      "address": [
+        {
+          "psm": 7,
+          "raw_text": ""
+        },
+        {
+          "psm": 13,
+          "raw_text": "شاع السأليطة ا"
+        }
+      ]
+    }
+  },
+  "ar_a_stress": {
+    "schema_version": "1.0",
+    "source": {
+      "file": "ar_a_stress.jpg",
+      "language": "ara",
+      "width": 900,
+      "height": 600,
+      "sha256": "e719581b51281dd6d667e945e00741a641c064351893670b4b97cd16ff6470f3"
+    },
+    "mode": "baseline",
+    "extracted": {
+      "company_name": "شركة النور للنقل",
+      "tax_id": "3849207",
+      "address": "شارع الوردء أريانة"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "Confidence and consensus not evaluated in this mode"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "شركة النور للنقل",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 1
+        },
+        "tax_id": {
+          "value": "3849207",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 1
+        },
+        "address": {
+          "value": "شارع الوردء أريانة",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 1
+        }
+      }
+    },
+    "latency_seconds": 0.4298,
+    "attempts": {
+      "company_name": [
+        {
+          "psm": 7,
+          "raw_text": "شركة النور للنقل"
+        }
+      ],
+      "tax_id": [
+        {
+          "psm": 7,
+          "raw_text": "3849207"
+        }
+      ],
+      "address": [
+        {
+          "psm": 7,
+          "raw_text": "شارع الوردء أريانة"
+        }
+      ]
+    }
+  },
+  "ar_b_clean": {
+    "schema_version": "1.0",
+    "source": {
+      "file": "ar_b_clean.png",
+      "language": "ara",
+      "width": 1200,
+      "height": 800,
+      "sha256": "de43acbd1a0f5bc51d9415fb85642ae27a3f9f164c9c57b06bd800071647d86e"
+    },
+    "mode": "baseline",
+    "extracted": {
+      "company_name": "سسةالئصة لخم 0",
+      "tax_id": "0527618",
+      "address": "نهج الزيتون» تونس"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "Confidence and consensus not evaluated in this mode"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "سسةالئصة لخم 0",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "tax_id": {
+          "value": "0527618",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 1
+        },
+        "address": {
+          "value": "نهج الزيتون» تونس",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 1
+        }
+      }
+    },
+    "latency_seconds": 0.5164,
+    "attempts": {
+      "company_name": [
+        {
+          "psm": 7,
+          "raw_text": ""
+        },
+        {
+          "psm": 13,
+          "raw_text": "سسةالئصة لخم 0"
+        }
+      ],
+      "tax_id": [
+        {
+          "psm": 7,
+          "raw_text": "0527618"
+        }
+      ],
+      "address": [
+        {
+          "psm": 7,
+          "raw_text": "نهج الزيتون» تونس"
+        }
+      ]
+    }
+  },
+  "ar_b_stress": {
+    "schema_version": "1.0",
+    "source": {
+      "file": "ar_b_stress.jpg",
+      "language": "ara",
+      "width": 900,
+      "height": 600,
+      "sha256": "bc7822e51cc1f91e1a03cbefa96f92972df9dffaabc65d1cde84e7022b3fae0d"
+    },
+    "mode": "baseline",
+    "extracted": {
+      "company_name": "عنس ةااصة فم 0",
+      "tax_id": "0527618",
+      "address": "نهج الزيتون» تونس"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "Confidence and consensus not evaluated in this mode"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "عنس ةااصة فم 0",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "tax_id": {
+          "value": "0527618",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 1
+        },
+        "address": {
+          "value": "نهج الزيتون» تونس",
+          "confidence": null,
+          "format_valid": true,
+          "candidate_count": 1
+        }
+      }
+    },
+    "latency_seconds": 0.515,
+    "attempts": {
+      "company_name": [
+        {
+          "psm": 7,
+          "raw_text": ""
+        },
+        {
+          "psm": 13,
+          "raw_text": "عنس ةااصة فم 0"
+        }
+      ],
+      "tax_id": [
+        {
+          "psm": 7,
+          "raw_text": "0527618"
+        }
+      ],
+      "address": [
+        {
+          "psm": 7,
+          "raw_text": "نهج الزيتون» تونس"
+        }
+      ]
+    }
+  }
+}

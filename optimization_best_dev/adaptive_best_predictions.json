@@ -1,0 +1,454 @@
+{
+  "company_fr": {
+    "schema_version": "1.1",
+    "source": {
+      "file": "company_fr.png",
+      "language": "fra",
+      "width": 1200,
+      "height": 800,
+      "sha256": "040cb441a190c2079ec8155e666b7d45c794e907b9d64f2816d87dc72563dc5f"
+    },
+    "mode": "adaptive_best",
+    "extracted": {
+      "company_name": "Nova Transit",
+      "tax_id": "1234567",
+      "address": "12 rue des Oliviers, Tunis"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "Adaptive early stop: untested alternatives; review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "Nova Transit",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "tax_id": {
+          "value": "1234567",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "address": {
+          "value": "12 rue des Oliviers, Tunis",
+          "confidence": 93.22727272727273,
+          "format_valid": true,
+          "candidate_count": 2
+        }
+      }
+    },
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "Nova Transit",
+          "value": "Nova Transit",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "Nova Transit",
+          "value": "Nova Transit",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "1234567",
+          "value": "1234567",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "1234567",
+          "value": "1234567",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "12 rue des Oliviers, Tunis",
+          "value": "12 rue des Oliviers, Tunis",
+          "confidence": 93.22727272727273,
+          "format_valid": true,
+          "selected": true,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "12 rue des Oliviers, Tunis",
+          "value": "12 rue des Oliviers, Tunis",
+          "confidence": 92.9090909090909,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        }
+      ]
+    },
+    "ocr_calls": 6,
+    "early_stopped_fields": [
+      "company_name",
+      "tax_id",
+      "address"
+    ],
+    "latency_seconds": 1.4224
+  },
+  "company_ar": {
+    "schema_version": "1.1",
+    "source": {
+      "file": "company_ar.png",
+      "language": "ara",
+      "width": 1200,
+      "height": 800,
+      "sha256": "0c581a058f9b75f74d25a0f8c22b9b369c4a6e4cb4edba5ea806d4d104963f28"
+    },
+    "mode": "adaptive_best",
+    "extracted": {
+      "company_name": "شركة الأفق للنقل",
+      "tax_id": "7654321",
+      "address": "شارع الياسمين» تونس"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "company_name: OCR candidates disagree; manual review recommended",
+        "tax_id: OCR candidates disagree; manual review recommended",
+        "address: OCR candidates disagree; manual review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "شركة الأفق للنقل",
+          "confidence": 92.0,
+          "format_valid": true,
+          "candidate_count": 8
+        },
+        "tax_id": {
+          "value": "7654321",
+          "confidence": 95.0,
+          "format_valid": true,
+          "candidate_count": 12
+        },
+        "address": {
+          "value": "شارع الياسمين» تونس",
+          "confidence": 80.70588235294117,
+          "format_valid": true,
+          "candidate_count": 8
+        }
+      }
+    },
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "شركة الأفق للنقل",
+          "value": "شركة الأفق للنقل",
+          "confidence": 90.64285714285714,
+          "format_valid": true,
+          "selected": false,
+          "model": "best_ara"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "شركة الأفق لل ا",
+          "value": "شركة الأفق لل ا",
+          "confidence": 40.916666666666664,
+          "format_valid": true,
+          "selected": false,
+          "model": "best_ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "شركة الأفق للنقل",
+          "value": "شركة الأفق للنقل",
+          "confidence": 90.42857142857143,
+          "format_valid": true,
+          "selected": false,
+          "model": "best_ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "شركة الأفق للنقل.",
+          "value": "شركة الأفق للنقل.",
+          "confidence": 51.6,
+          "format_valid": true,
+          "selected": false,
+          "model": "best_ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "شركة الأفق للنقل",
+          "value": "شركة الأفق للنقل",
+          "confidence": 90.64285714285714,
+          "format_valid": true,
+          "selected": false,
+          "model": "best_ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "شركة الأفق للنقل.",
+          "value": "شركة الأفق للنقل.",
+          "confidence": 51.13333333333333,
+          "format_valid": true,
+          "selected": false,
+          "model": "best_ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "شركة الأفق للنقل",
+          "value": "شركة الأفق للنقل",
+          "confidence": 89.71428571428571,
+          "format_valid": true,
+          "selected": false,
+          "model": "best_ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "شركة الأفق للنقل",
+          "value": "شركة الأفق للنقل",
+          "confidence": 92.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "best_ara"
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "1654321",
+          "value": "1654321",
+          "confidence": 88.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "original",
+          "psm": 8,
+          "raw_text": "7854821",
+          "value": "7854821",
+          "confidence": 51.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "7854821",
+          "value": "7854821",
+          "confidence": 51.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "1654321",
+          "value": "1654321",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 8,
+          "raw_text": "7654321",
+          "value": "7654321",
+          "confidence": 42.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "7654321",
+          "value": "7654321",
+          "confidence": 42.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "1654321",
+          "value": "1654321",
+          "confidence": 86.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 8,
+          "raw_text": "7654321",
+          "value": "7654321",
+          "confidence": 46.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "7654321",
+          "value": "7654321",
+          "confidence": 46.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "1694321",
+          "value": "1694321",
+          "confidence": 86.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "7654321",
+          "value": "7654321",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "7654321",
+          "value": "7654321",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "شارع الياسمين» تونس",
+          "value": "شارع الياسمين» تونس",
+          "confidence": 72.70588235294117,
+          "format_valid": true,
+          "selected": false,
+          "model": "best_ara"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "شارع الياسمينة توق 000000000",
+          "value": "شارع الياسمينة توق 000000000",
+          "confidence": 38.72,
+          "format_valid": true,
+          "selected": false,
+          "model": "best_ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "شارع الياسمين؛ تونس",
+          "value": "شارع الياسمين؛ تونس",
+          "confidence": 73.52941176470588,
+          "format_valid": true,
+          "selected": false,
+          "model": "best_ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "'شارع الياسمين؛ تونس.",
+          "value": "'شارع الياسمين؛ تونس.",
+          "confidence": 43.05263157894737,
+          "format_valid": true,
+          "selected": false,
+          "model": "best_ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "شارع الياسمين» تونس",
+          "value": "شارع الياسمين» تونس",
+          "confidence": 73.23529411764706,
+          "format_valid": true,
+          "selected": false,
+          "model": "best_ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "'شارع الياسمين؛ تونس.",
+          "value": "'شارع الياسمين؛ تونس.",
+          "confidence": 43.68421052631579,
+          "format_valid": true,
+          "selected": false,
+          "model": "best_ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "شارع الياسمين» تونس",
+          "value": "شارع الياسمين» تونس",
+          "confidence": 80.70588235294117,
+          "format_valid": true,
+          "selected": true,
+          "model": "best_ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "شارع الياسمين؛ تونس",
+          "value": "شارع الياسمين؛ تونس",
+          "confidence": 64.82352941176471,
+          "format_valid": true,
+          "selected": false,
+          "model": "best_ara"
+        }
+      ]
+    },
+    "ocr_calls": 28,
+    "early_stopped_fields": [],
+    "latency_seconds": 6.8932
+  }
+}

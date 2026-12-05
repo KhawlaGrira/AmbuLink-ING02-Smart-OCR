@@ -1,0 +1,1692 @@
+{
+  "fr_a_clean": {
+    "schema_version": "1.1",
+    "source": {
+      "file": "fr_a_clean.png",
+      "language": "fra",
+      "width": 1200,
+      "height": 800,
+      "sha256": "595eb61540e2f2fd38bf8461129aa845b80979e22d3bbd811427bec2b87c671f"
+    },
+    "mode": "adaptive",
+    "extracted": {
+      "company_name": "Atlas Fictif",
+      "tax_id": "4826190",
+      "address": "24 rue des Jasmins, Tunis"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "Adaptive early stop: untested alternatives; review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "Atlas Fictif",
+          "confidence": 91.9090909090909,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "tax_id": {
+          "value": "4826190",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "address": {
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": 92.76190476190476,
+          "format_valid": true,
+          "candidate_count": 2
+        }
+      }
+    },
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "Atlas Fictif",
+          "value": "Atlas Fictif",
+          "confidence": 91.9090909090909,
+          "format_valid": true,
+          "selected": true,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "Atlas Fictif",
+          "value": "Atlas Fictif",
+          "confidence": 91.9090909090909,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 93.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "24 rue des Jasmins, Tunis",
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": 92.76190476190476,
+          "format_valid": true,
+          "selected": true,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "24 rue des Jasmins, Tunis",
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": 92.52380952380952,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        }
+      ]
+    },
+    "ocr_calls": 6,
+    "early_stopped_fields": [
+      "company_name",
+      "tax_id",
+      "address"
+    ],
+    "latency_seconds": 0.6428
+  },
+  "fr_a_stress": {
+    "schema_version": "1.1",
+    "source": {
+      "file": "fr_a_stress.jpg",
+      "language": "fra",
+      "width": 900,
+      "height": 600,
+      "sha256": "1cc403c0da0b71dcd7c7f03a543423cbac5541aee0c268c6dacdf288f4833377"
+    },
+    "mode": "adaptive",
+    "extracted": {
+      "company_name": "Atlas Fictif",
+      "tax_id": "4826190",
+      "address": "24 rue des Jasmins, Tunis"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "Adaptive early stop: untested alternatives; review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "Atlas Fictif",
+          "confidence": 92.0,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "tax_id": {
+          "value": "4826190",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "address": {
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": 92.9047619047619,
+          "format_valid": true,
+          "candidate_count": 2
+        }
+      }
+    },
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "Atlas Fictif",
+          "value": "Atlas Fictif",
+          "confidence": 91.45454545454545,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "Atlas Fictif",
+          "value": "Atlas Fictif",
+          "confidence": 92.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "fra"
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "4826190",
+          "value": "4826190",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "24 rue des Jasmins, Tunis",
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": 92.9047619047619,
+          "format_valid": true,
+          "selected": true,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "24 rue des Jasmins, Tunis",
+          "value": "24 rue des Jasmins, Tunis",
+          "confidence": 92.76190476190476,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        }
+      ]
+    },
+    "ocr_calls": 6,
+    "early_stopped_fields": [
+      "company_name",
+      "tax_id",
+      "address"
+    ],
+    "latency_seconds": 0.5863
+  },
+  "fr_b_clean": {
+    "schema_version": "1.1",
+    "source": {
+      "file": "fr_b_clean.png",
+      "language": "fra",
+      "width": 1200,
+      "height": 800,
+      "sha256": "ad2daa9c1c9cc97c07eaad450fe959f055c11f7fe6a4bd74442a94f2e70eacfb"
+    },
+    "mode": "adaptive",
+    "extracted": {
+      "company_name": "Orion Mobilite",
+      "tax_id": "0918374",
+      "address": "8 avenue des Pins, Ariana"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "Adaptive early stop: untested alternatives; review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "Orion Mobilite",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 8
+        },
+        "tax_id": {
+          "value": "0918374",
+          "confidence": 95.0,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "address": {
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": 93.42857142857143,
+          "format_valid": true,
+          "candidate_count": 2
+        }
+      }
+    },
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 95.61538461538461,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 58.07692307692308,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 95.61538461538461,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 91.53846153846153,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 95.61538461538461,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 91.15384615384616,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 88.84615384615384,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "fra"
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "8 avenue des Pins, Ariana",
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": 93.42857142857143,
+          "format_valid": true,
+          "selected": true,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "8 avenue des Pins, Ariana",
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": 93.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        }
+      ]
+    },
+    "ocr_calls": 12,
+    "early_stopped_fields": [
+      "tax_id",
+      "address"
+    ],
+    "latency_seconds": 1.1185
+  },
+  "fr_b_stress": {
+    "schema_version": "1.1",
+    "source": {
+      "file": "fr_b_stress.jpg",
+      "language": "fra",
+      "width": 900,
+      "height": 600,
+      "sha256": "660a109f5a0147f76df0351175b3c70c0dcbb6ee952cce83063a5a460adf6e13"
+    },
+    "mode": "adaptive",
+    "extracted": {
+      "company_name": "Orion Mobilite",
+      "tax_id": "0918374",
+      "address": "8 avenue des Pins, Ariana"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "Adaptive early stop: untested alternatives; review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "Orion Mobilite",
+          "confidence": 95.0,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "tax_id": {
+          "value": "0918374",
+          "confidence": 95.0,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "address": {
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": 93.57142857142857,
+          "format_valid": true,
+          "candidate_count": 2
+        }
+      }
+    },
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "Orion Mobilite",
+          "value": "Orion Mobilite",
+          "confidence": 94.61538461538461,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "0918374",
+          "value": "0918374",
+          "confidence": 94.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "8 avenue des Pins, Ariana",
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": 93.19047619047619,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "8 avenue des Pins, Ariana",
+          "value": "8 avenue des Pins, Ariana",
+          "confidence": 93.57142857142857,
+          "format_valid": true,
+          "selected": true,
+          "model": "fra"
+        }
+      ]
+    },
+    "ocr_calls": 6,
+    "early_stopped_fields": [
+      "company_name",
+      "tax_id",
+      "address"
+    ],
+    "latency_seconds": 0.6384
+  },
+  "ar_a_clean": {
+    "schema_version": "1.1",
+    "source": {
+      "file": "ar_a_clean.png",
+      "language": "ara",
+      "width": 1200,
+      "height": 800,
+      "sha256": "7893633f4054126240503e27b4bfdd5cd6432736ec9e45dbd850eb07a9d5f1c9"
+    },
+    "mode": "adaptive",
+    "extracted": {
+      "company_name": "شركة النور للنقل",
+      "tax_id": "3849207",
+      "address": "شارع الورد أريانة"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "address: low or unavailable OCR confidence",
+        "address: OCR candidates disagree; manual review recommended",
+        "Adaptive early stop: untested alternatives; review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "شركة النور للنقل",
+          "confidence": 92.0,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "tax_id": {
+          "value": "3849207",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 12
+        },
+        "address": {
+          "value": "شارع الورد أريانة",
+          "confidence": 79.4,
+          "format_valid": true,
+          "candidate_count": 8
+        }
+      }
+    },
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "شركة النور للنقل",
+          "value": "شركة النور للنقل",
+          "confidence": 91.57142857142857,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "شركة النور للنقل",
+          "value": "شركة النور للنقل",
+          "confidence": 92.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "ara"
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "eng"
+        },
+        {
+          "variant": "original",
+          "psm": 8,
+          "raw_text": "38492077",
+          "value": "38492077",
+          "confidence": 27.0,
+          "format_valid": false,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "38492077",
+          "value": "38492077",
+          "confidence": 27.0,
+          "format_valid": false,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 8,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 3.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 3.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 8,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 0.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 0.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 92.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "شارع الوردء أريانة",
+          "value": "شارع الوردء أريانة",
+          "confidence": 64.875,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "اشاعالوك أبيلة 00000",
+          "value": "اشاعالوك أبيلة 00000",
+          "confidence": 8.61111111111111,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "شارع الوردء أريانة",
+          "value": "شارع الوردء أريانة",
+          "confidence": 72.375,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "شارع الورد. أريانة.",
+          "value": "شارع الورد. أريانة.",
+          "confidence": 54.470588235294116,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "شارع الوردء أريانة",
+          "value": "شارع الوردء أريانة",
+          "confidence": 67.875,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "شارع الورد. أريانة.",
+          "value": "شارع الورد. أريانة.",
+          "confidence": 73.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "شارع الوردء أريانة",
+          "value": "شارع الوردء أريانة",
+          "confidence": 69.125,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "شارع الورد أريانة",
+          "value": "شارع الورد أريانة",
+          "confidence": 79.4,
+          "format_valid": true,
+          "selected": true,
+          "model": "ara"
+        }
+      ]
+    },
+    "ocr_calls": 22,
+    "early_stopped_fields": [
+      "company_name"
+    ],
+    "latency_seconds": 1.46
+  },
+  "ar_a_stress": {
+    "schema_version": "1.1",
+    "source": {
+      "file": "ar_a_stress.jpg",
+      "language": "ara",
+      "width": 900,
+      "height": 600,
+      "sha256": "9a01a23885e20d318d445e074a849949c10dc620b60c3a3d2bc75fac279ff93e"
+    },
+    "mode": "adaptive",
+    "extracted": {
+      "company_name": "شركة النور للنقل",
+      "tax_id": "3849207",
+      "address": "شارع الورد. أريانة"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "company_name: OCR candidates disagree; manual review recommended",
+        "address: OCR candidates disagree; manual review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "شركة النور للنقل",
+          "confidence": 92.07142857142857,
+          "format_valid": true,
+          "candidate_count": 8
+        },
+        "tax_id": {
+          "value": "3849207",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 12
+        },
+        "address": {
+          "value": "شارع الورد. أريانة",
+          "confidence": 85.125,
+          "format_valid": true,
+          "candidate_count": 8
+        }
+      }
+    },
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "شركة النور للنقل",
+          "value": "شركة النور للنقل",
+          "confidence": 87.35714285714286,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "شكة التور لتك 000000",
+          "value": "شكة التور لتك 000000",
+          "confidence": 41.705882352941174,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "شركة النور للنقل",
+          "value": "شركة النور للنقل",
+          "confidence": 92.07142857142857,
+          "format_valid": true,
+          "selected": true,
+          "model": "ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "شركة النور للنقل ‏",
+          "value": "شركة النور للنقل",
+          "confidence": 52.3125,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "شركة النور للنقل",
+          "value": "شركة النور للنقل",
+          "confidence": 91.78571428571429,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "شركة النور للنقل ‏",
+          "value": "شركة النور للنقل",
+          "confidence": 52.0625,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "شركة النور للنقل",
+          "value": "شركة النور للنقل",
+          "confidence": 91.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "شركة النور للنقل.",
+          "value": "شركة النور للنقل.",
+          "confidence": 71.73333333333333,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "eng"
+        },
+        {
+          "variant": "original",
+          "psm": 8,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 8,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 38.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 38.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 8,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 26.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 26.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "3849207",
+          "value": "3849207",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "شارع الوردء أريانة",
+          "value": "شارع الوردء أريانة",
+          "confidence": 59.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "شاعالوك أييلة 0000000",
+          "value": "شاعالوك أييلة 0000000",
+          "confidence": 15.894736842105264,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "شارع الوردء أريانة",
+          "value": "شارع الوردء أريانة",
+          "confidence": 81.125,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "شارع الورد. أريانة.",
+          "value": "شارع الورد. أريانة.",
+          "confidence": 73.76470588235294,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "شارع الوردء أريانة",
+          "value": "شارع الوردء أريانة",
+          "confidence": 62.75,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "شارع الورد. أريانة.",
+          "value": "شارع الورد. أريانة.",
+          "confidence": 67.88235294117646,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "شارع الوردء أريانة",
+          "value": "شارع الوردء أريانة",
+          "confidence": 78.625,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "شارع الورد. أريانة",
+          "value": "شارع الورد. أريانة",
+          "confidence": 85.125,
+          "format_valid": true,
+          "selected": true,
+          "model": "ara"
+        }
+      ]
+    },
+    "ocr_calls": 28,
+    "early_stopped_fields": [],
+    "latency_seconds": 1.6574
+  },
+  "ar_b_clean": {
+    "schema_version": "1.1",
+    "source": {
+      "file": "ar_b_clean.png",
+      "language": "ara",
+      "width": 1200,
+      "height": 800,
+      "sha256": "d6b9cc82c64cb0c7a506c0b4012ecc9be49efb7e688bddcdc6411f90b20ac370"
+    },
+    "mode": "adaptive",
+    "extracted": {
+      "company_name": "مؤسسة النجمة للخدمات",
+      "tax_id": "0527618",
+      "address": "نهج الزيتون. تونس"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "address: OCR candidates disagree; manual review recommended",
+        "Adaptive early stop: untested alternatives; review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "مؤسسة النجمة للخدمات",
+          "confidence": 91.27777777777777,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "tax_id": {
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 12
+        },
+        "address": {
+          "value": "نهج الزيتون. تونس",
+          "confidence": 86.66666666666667,
+          "format_valid": true,
+          "candidate_count": 8
+        }
+      }
+    },
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "مؤسسة النجمة للخدمات",
+          "value": "مؤسسة النجمة للخدمات",
+          "confidence": 90.94444444444444,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "مؤسسة النجمة للخدمات",
+          "value": "مؤسسة النجمة للخدمات",
+          "confidence": 91.27777777777777,
+          "format_valid": true,
+          "selected": true,
+          "model": "ara"
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "eng"
+        },
+        {
+          "variant": "original",
+          "psm": 8,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 31.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 31.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 8,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 80.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 80.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 8,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 76.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 76.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 84.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "نهج الزيتون. تونس",
+          "value": "نهج الزيتون. تونس",
+          "confidence": 80.6,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "تمع الشهون تومت ا",
+          "value": "تمع الشهون تومت ا",
+          "confidence": 18.714285714285715,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "نهج الزيتون. تونس",
+          "value": "نهج الزيتون. تونس",
+          "confidence": 73.06666666666666,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": ".نهج الزيتون, تونس",
+          "value": ".نهج الزيتون, تونس",
+          "confidence": 36.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "نهج الزيتون. تونس",
+          "value": "نهج الزيتون. تونس",
+          "confidence": 75.46666666666667,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": ".نهج الزيتون, تونس",
+          "value": ".نهج الزيتون, تونس",
+          "confidence": 22.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "نهج الزيتون. تونس",
+          "value": "نهج الزيتون. تونس",
+          "confidence": 86.66666666666667,
+          "format_valid": true,
+          "selected": true,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "نهج الزيتون, تونس",
+          "value": "نهج الزيتون, تونس",
+          "confidence": 58.4,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        }
+      ]
+    },
+    "ocr_calls": 22,
+    "early_stopped_fields": [
+      "company_name"
+    ],
+    "latency_seconds": 1.4939
+  },
+  "ar_b_stress": {
+    "schema_version": "1.1",
+    "source": {
+      "file": "ar_b_stress.jpg",
+      "language": "ara",
+      "width": 900,
+      "height": 600,
+      "sha256": "17a57a4d616689e21e96fdb20649b3861a3c4fd48db4b93b6fa054d298fc22e7"
+    },
+    "mode": "adaptive",
+    "extracted": {
+      "company_name": "مؤسسة النجمة للخدمات",
+      "tax_id": "0527618",
+      "address": "نهج الزيتون. تونس"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "address: OCR candidates disagree; manual review recommended",
+        "Adaptive early stop: untested alternatives; review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "مؤسسة النجمة للخدمات",
+          "confidence": 91.66666666666667,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "tax_id": {
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 12
+        },
+        "address": {
+          "value": "نهج الزيتون. تونس",
+          "confidence": 88.8,
+          "format_valid": true,
+          "candidate_count": 8
+        }
+      }
+    },
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "مؤسسة النجمة للخدمات",
+          "value": "مؤسسة النجمة للخدمات",
+          "confidence": 91.27777777777777,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "مؤسسة النجمة للخدمات",
+          "value": "مؤسسة النجمة للخدمات",
+          "confidence": 91.66666666666667,
+          "format_valid": true,
+          "selected": true,
+          "model": "ara"
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "eng"
+        },
+        {
+          "variant": "original",
+          "psm": 8,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 8,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 75.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 75.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 8,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 69.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 69.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "0527618",
+          "value": "0527618",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "نهج الزيتون. تونس",
+          "value": "نهج الزيتون. تونس",
+          "confidence": 79.73333333333333,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "تمع الشعون تومت ا",
+          "value": "تمع الشعون تومت ا",
+          "confidence": 27.5,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "نهج الزيتون. تونس",
+          "value": "نهج الزيتون. تونس",
+          "confidence": 78.93333333333334,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "'نهج الزيتون تونس",
+          "value": "'نهج الزيتون تونس",
+          "confidence": 17.066666666666666,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "نهج الزيتون. تونس",
+          "value": "نهج الزيتون. تونس",
+          "confidence": 83.26666666666667,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "'نهج الزيتون, تونس",
+          "value": "'نهج الزيتون, تونس",
+          "confidence": 42.25,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "نهج الزيتون. تونس",
+          "value": "نهج الزيتون. تونس",
+          "confidence": 88.8,
+          "format_valid": true,
+          "selected": true,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "نهج الزيتون. تونس",
+          "value": "نهج الزيتون. تونس",
+          "confidence": 69.6,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        }
+      ]
+    },
+    "ocr_calls": 22,
+    "early_stopped_fields": [
+      "company_name"
+    ],
+    "latency_seconds": 1.4921
+  }
+}

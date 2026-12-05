@@ -1,0 +1,457 @@
+{
+  "company_fr": {
+    "schema_version": "1.1",
+    "source": {
+      "file": "company_fr.png",
+      "language": "fra",
+      "width": 1200,
+      "height": 800,
+      "sha256": "aecbd5281af23b98a6c4a424fff080e7f88395fe6ee1e1e0268b6f473967902a"
+    },
+    "mode": "adaptive",
+    "extracted": {
+      "company_name": "Nova Transit",
+      "tax_id": "1234567",
+      "address": "12 rue des Oliviers, Tunis"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "company_name: OCR candidates disagree; manual review recommended",
+        "Adaptive early stop: untested alternatives; review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "Nova Transit",
+          "confidence": 95.27272727272727,
+          "format_valid": true,
+          "candidate_count": 8
+        },
+        "tax_id": {
+          "value": "1234567",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "address": {
+          "value": "12 rue des Oliviers, Tunis",
+          "confidence": 93.95454545454545,
+          "format_valid": true,
+          "candidate_count": 2
+        }
+      }
+    },
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "Nova Transit",
+          "value": "Nova Transit",
+          "confidence": 52.72727272727273,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "Nova Transit",
+          "value": "Nova Transit",
+          "confidence": 54.27272727272727,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "Nova Transit",
+          "value": "Nova Transit",
+          "confidence": 73.0909090909091,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "Nova Transit",
+          "value": "Nova Transit",
+          "confidence": 95.27272727272727,
+          "format_valid": true,
+          "selected": true,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "Nova Transit",
+          "value": "Nova Transit",
+          "confidence": 49.54545454545455,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "Nova Transit",
+          "value": "Nova Transit",
+          "confidence": 95.27272727272727,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "Nova Iransit",
+          "value": "Nova Iransit",
+          "confidence": 52.27272727272727,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "Nova Transit",
+          "value": "Nova Transit",
+          "confidence": 86.72727272727273,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "1234567",
+          "value": "1234567",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "1234567",
+          "value": "1234567",
+          "confidence": 95.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "12 rue des Oliviers, Tunis",
+          "value": "12 rue des Oliviers, Tunis",
+          "confidence": 93.95454545454545,
+          "format_valid": true,
+          "selected": true,
+          "model": "fra"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "12 rue des Oliviers, Tunis",
+          "value": "12 rue des Oliviers, Tunis",
+          "confidence": 92.63636363636364,
+          "format_valid": true,
+          "selected": false,
+          "model": "fra"
+        }
+      ]
+    },
+    "ocr_calls": 12,
+    "early_stopped_fields": [
+      "tax_id",
+      "address"
+    ],
+    "latency_seconds": 1.1997
+  },
+  "company_ar": {
+    "schema_version": "1.1",
+    "source": {
+      "file": "company_ar.png",
+      "language": "ara",
+      "width": 1200,
+      "height": 800,
+      "sha256": "830aee3682de49f584b32a3d9b4eb11a9094415efbb0f274d2cc21f8fa7879b8"
+    },
+    "mode": "adaptive",
+    "extracted": {
+      "company_name": "شركة الأفق للنقل",
+      "tax_id": "7654321",
+      "address": "شارع الياسمين, تونس"
+    },
+    "quality": {
+      "status": "review_required",
+      "warnings": [
+        "tax_id: OCR candidates disagree; manual review recommended",
+        "address: low or unavailable OCR confidence",
+        "address: OCR candidates disagree; manual review recommended",
+        "Adaptive early stop: untested alternatives; review recommended"
+      ],
+      "fields": {
+        "company_name": {
+          "value": "شركة الأفق للنقل",
+          "confidence": 92.0,
+          "format_valid": true,
+          "candidate_count": 2
+        },
+        "tax_id": {
+          "value": "7654321",
+          "confidence": 96.0,
+          "format_valid": true,
+          "candidate_count": 12
+        },
+        "address": {
+          "value": "شارع الياسمين, تونس",
+          "confidence": 62.05882352941177,
+          "format_valid": true,
+          "candidate_count": 8
+        }
+      }
+    },
+    "attempts": {
+      "company_name": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "شركة الأفق للنقل",
+          "value": "شركة الأفق للنقل",
+          "confidence": 92.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "شركة الأفق للنقل",
+          "value": "شركة الأفق للنقل",
+          "confidence": 90.85714285714286,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        }
+      ],
+      "tax_id": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "7654321",
+          "value": "7654321",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": true,
+          "model": "eng"
+        },
+        {
+          "variant": "original",
+          "psm": 8,
+          "raw_text": "7854821",
+          "value": "7854821",
+          "confidence": 41.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "7854821",
+          "value": "7854821",
+          "confidence": 41.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "7654321",
+          "value": "7654321",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 8,
+          "raw_text": "7654321",
+          "value": "7654321",
+          "confidence": 67.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "7654321",
+          "value": "7654321",
+          "confidence": 67.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "7654321",
+          "value": "7654321",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 8,
+          "raw_text": "7654321",
+          "value": "7654321",
+          "confidence": 67.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "7654321",
+          "value": "7654321",
+          "confidence": 67.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "7654321",
+          "value": "7654321",
+          "confidence": 94.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 8,
+          "raw_text": "7654321",
+          "value": "7654321",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "7654321",
+          "value": "7654321",
+          "confidence": 96.0,
+          "format_valid": true,
+          "selected": false,
+          "model": "eng"
+        }
+      ],
+      "address": [
+        {
+          "variant": "original",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "original",
+          "psm": 13,
+          "raw_text": "شان الباسمين\" ولص 0",
+          "value": "شان الباسمين\" ولص 0",
+          "confidence": 10.25,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "otsu",
+          "psm": 13,
+          "raw_text": "شارع الياسمين, تونس",
+          "value": "شارع الياسمين, تونس",
+          "confidence": 62.05882352941177,
+          "format_valid": true,
+          "selected": true,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_tight",
+          "psm": 13,
+          "raw_text": "شارع الياسمين, تونس",
+          "value": "شارع الياسمين, تونس",
+          "confidence": 53.76470588235294,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 7,
+          "raw_text": "",
+          "value": null,
+          "confidence": null,
+          "format_valid": false,
+          "selected": false,
+          "model": "ara"
+        },
+        {
+          "variant": "gray_2x",
+          "psm": 13,
+          "raw_text": "شارع الياسمين, تونس",
+          "value": "شارع الياسمين, تونس",
+          "confidence": 49.23529411764706,
+          "format_valid": true,
+          "selected": false,
+          "model": "ara"
+        }
+      ]
+    },
+    "ocr_calls": 22,
+    "early_stopped_fields": [
+      "company_name"
+    ],
+    "latency_seconds": 1.5538
+  }
+}
