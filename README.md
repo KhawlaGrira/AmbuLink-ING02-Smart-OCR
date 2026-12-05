@@ -236,4 +236,3 @@ Run `python -m pytest -q` from this directory. The consolidated suite covers nor
 - `adaptive_best` was evaluated on the Windows development and comparison datasets, not on the holdout. Optional model files are not committed; the model hash is recorded in the corresponding comparison report.
 - Different fonts, OS versions and traineddata can affect accuracy and speed. Keep original images frozen and compare on the same data.
 
-For the full French implementation and delivery walkthrough, see [GUIDE_A_Z.md](GUIDE_A_Z.md).
