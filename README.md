@@ -44,26 +44,35 @@ flowchart TD
 - **Human review:** missing/invalid fields, low confidence, disagreements, or untested alternatives trigger review. All documents in the reported optimized Windows benchmark were routed to review. No evidence supports automatic acceptance reliability.
 - **Ground truth isolation:** reference labels are used for evaluation, never to select OCR candidates.
 
+
 ## Repository layout
 
 ```text
-AmbuLink_Complete/
-├── data/                         # primary forms and ground_truth.json
-├── validation_results/documents/ # frozen additional synthetic benchmark
-├── generate_documents.py         # reproduce the primary forms
-├── ocr.py                        # baseline, processed, exhaustive OCR
-├── engineering.py                # validation, original inference and audit
-├── ocr_next.py                   # single_pass, adaptive, adaptive_best
-├── run_ocr.py                    # recommended inference CLI
-├── main.py                       # primary evaluation and CER
-├── benchmark.py                  # generate & evaluate additional forms
-├── optimize.py                   # compare profiles on frozen datasets
-├── holdout.py                    # generate distinct forms for one chosen profile
-├── tests/                        # unit and integration tests
-├── docs/                         # complete guide and separate run evidence
-├── requirements.txt
-├── pytest.ini
-└── .gitignore
+AmbuLink-ING02-Smart-OCR/
+├── data/                         # Synthetic French and Arabic company forms
+├── docs/                         # Technical documentation and archived evidence
+├── holdout_windows/              # Additional reserved evaluation
+├── optimization_dev/             # Development dataset comparison
+├── optimization_results/         # OCR performance benchmark
+├── optimization_best_dev/        # Alternative Arabic model comparison
+├── optimization_best_benchmark/  # Alternative model benchmark
+├── outputs/                      # Extracted JSON and inference reports
+├── tests/                        # Automated software tests
+├── validation_results/
+│   └── documents/                # Frozen synthetic benchmark dataset
+├── benchmark.py                  # Benchmark generation and evaluation
+├── engineering.py                # Input validation and quality control
+├── generate_documents.py         # Bilingual synthetic document generation
+├── holdout.py                    # Additional evaluation dataset
+├── main.py                       # Primary OCR evaluation and metrics
+├── ocr.py                        # Baseline and exhaustive OCR engine
+├── ocr_next.py                   # Single-pass and adaptive OCR engine
+├── optimize.py                   # Comparative performance evaluation
+├── run_ocr.py                    # Independent inference CLI
+├── pytest.ini                    # Test configuration
+├── requirements.txt              # Python dependencies
+├── .gitignore                    # Repository exclusion rules
+└── README.md                     # Project documentation
 ```
 
 ## Installation (Windows CMD)
@@ -127,19 +136,40 @@ python optimize.py --output optimization_best_benchmark --modes adaptive adaptiv
 
 Do not replace the installed Arabic model. `adaptive_best` uses the alternative for Arabic text, not for the numeric field. Adopt it only if measured improvements justify the latency and there are no unacceptable regressions. The corrected code was successfully exercised with the downloaded alternative model under Windows. The earlier missing-TSV failure is resolved.
 
+
 ### Fresh evaluation after choosing a profile
 
-```cmd
-python holdout.py --mode adaptive --output holdout_windows
-```
+The recommended profile is `adaptive`, selected on the basis of the development and benchmark experiments.
 
-Or, if selected based on earlier experiments:
+To reproduce the additional synthetic evaluation, use a new, previously unused output directory:
 
 ```cmd
-python holdout.py --mode adaptive_best --best-dir models/tessdata_best --output holdout_windows
+python holdout.py --mode adaptive --output holdout_new
 ```
 
-Choose one before viewing the results. The final Windows evaluation used `adaptive`. The generator refuses to overwrite the holdout; this is intentional. To compare another profile on those already observed images, use `optimize.py --dataset holdout_windows/documents --output holdout_exploratory --modes adaptive_best --best-dir models/tessdata_best` and label that run exploratory, not a new holdout. Four distinct synthetic forms, each with clean and degraded variants, use the same fixed layout. The included Linux holdout is already observed and must not be presented as an untouched blind test. Any further tuning requires new reserved examples.
+Alternatively, if the experimental Arabic model was selected before observing the evaluation results:
+
+```cmd
+python holdout.py --mode adaptive_best --best-dir models/tessdata_best --output holdout_new
+```
+
+Run only one of these commands for a reserved evaluation. Use a different output directory for each subsequent run.
+
+The generator intentionally refuses to overwrite existing holdout documents, preserving experimental evidence and reproducibility.
+
+The original Windows evaluation is available in [holdout_windows/summary.md](holdout_windows/summary.md).
+
+To compare another profile on the existing evaluation images:
+
+```cmd
+python optimize.py --dataset holdout_windows/documents --output holdout_exploratory --modes adaptive_best --best-dir models/tessdata_best
+```
+
+Such a comparison must be treated as exploratory rather than as an independent holdout evaluation.
+
+The evaluation includes four additional synthetic company forms, each with clean and degraded variants, using the same fixed layout.
+
+The cases were previously evaluated in the Linux reference environment. Therefore, the Windows evaluation should not be considered a universally blind test or evidence of production-level reliability.
 
 ## Evaluation metrics
 

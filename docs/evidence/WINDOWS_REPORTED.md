@@ -1,8 +1,28 @@
-# Windows development measurements (reported terminal logs)
 
-These values were transcribed from the user's actual Windows terminal output, not produced by the consolidated archive. The original Windows PNG/JPEG files and complete prediction reports were not supplied as files; the attached screenshots are not the original image bytes. Preserve your local originals and rerun to obtain matching evidence. The Linux files in `../reference_linux/` are separate and must never be represented as Windows results.
+# Historical Windows Development Measurements
 
-Environment: Windows 10, Python 3.12.10, Tesseract 5.5.3.20260724, Pillow 12.3.0, pytesseract 0.3.13, OpenCV 4.13.0, NumPy 2.3.5, pytest 9.0.2. Later comparisons used `OMP_THREAD_LIMIT=1`.
+> **Historical experimental evidence — December 2026**
+>
+> This document preserves measurements collected during the
+> incremental development and optimization of the AmbuLink
+> ING-02 OCR pipeline.
+>
+> These results predate the final consolidated implementation
+> and are retained for experimental traceability.
+>
+> For the latest verified Windows results, including the
+> 42 automated tests, the alternative Arabic model evaluation,
+> and the additional holdout, please refer to the
+> [main project README](../../README.md).
+
+The experiments below were conducted during earlier development
+iterations. Their accuracy and latency measurements should be
+interpreted within their original experimental configurations.
+
+The archived Linux results in `../reference_linux/` represent
+separate experiments performed on regenerated synthetic documents
+and must not be confused with Windows measurements.
+
 
 ## Two development forms
 
@@ -39,6 +59,60 @@ Adaptive latency reduction vs optimized in the same comparison: 67.24% (3.05x sp
 
 Original optimized benchmark breakdown: French 12/12, Arabic 8/12, clean 10/12, degraded 10/12, company names 8/8, tax IDs 8/8, addresses 4/8. All eight images routed to review; no automatic acceptance. No claim of calibrated safety or production reliability.
 
-## Tests and model experiment
 
-Windows tests: 5, 13, 17, 25 and finally 36/36 passed in successive versions; last confirmed 36 passed in 3.64 s. The alternate model `ara.traineddata` downloaded (12,603,724 bytes), Tesseract listed `ara`, but adaptive_best crashed because the isolated model directory lacked output-format configs. The subsequent explicit TXT/TSV output-flag fix is in the consolidated code. The alternative model's accuracy and final Windows test results have not yet been reported. Do not invent them.
+## Historical Tests and Model Experiment
+
+During the incremental development of the OCR pipeline,
+the automated test suite progressed through 5, 13, 17,
+25 and 36 successful tests.
+
+The initial alternative Arabic model experiment encountered
+an output-generation issue because the isolated tessdata
+directory did not contain the required output-format
+configuration files.
+
+This issue was subsequently resolved through explicit
+Tesseract TXT and TSV output flags.
+
+## Final Consolidated Validation
+
+The consolidated implementation was successfully evaluated
+under Windows on December 5, 2026.
+
+| Metric | Final result |
+|---|---:|
+| Automated tests | 42/42 passed |
+| Test execution time | 13.12 s |
+| Primary forms exact match | 83.33% (5/6) |
+| Primary forms CER | 1.15% |
+| Adaptive benchmark exact match | 83.33% (20/24) |
+| Adaptive benchmark CER | 1.43% |
+| Adaptive benchmark mean latency | 3.4766 s |
+| Latency reduction vs. exhaustive OCR | 62.42% |
+| Adaptive Best benchmark exact match | 83.33% (20/24) |
+| Adaptive Best benchmark CER | 1.14% |
+| Adaptive holdout exact match | 79.17% (19/24) |
+| Adaptive holdout CER | 1.39% |
+
+The `adaptive` profile was selected as the recommended default
+because it provides a balanced trade-off between field-level
+accuracy and computational efficiency.
+
+The alternative Arabic model remains an optional experimental
+profile. It reduced benchmark CER but did not improve exact
+field-level accuracy.
+
+All evaluated benchmark and holdout documents required human
+review. Automatic acceptance reliability has therefore not
+been established.
+
+### Final Experimental Reports
+
+- [Main project documentation](../../README.md)
+- [Development comparison](../../optimization_dev/summary.md)
+- [OCR benchmark](../../optimization_results/summary.md)
+- [Alternative Arabic model evaluation](../../optimization_best_benchmark/summary.md)
+- [Additional Windows holdout](../../holdout_windows/summary.md)
+
+The historical measurements above are preserved for transparency
+and must not be interpreted as the latest consolidated results.
